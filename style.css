@@ -19,11 +19,45 @@
   --gray-700: #374151;
   --gray-800: #1f2937;
   --gray-900: #111827;
+  --bg-primary: #F5F5F5; /* Background color */
+  --bg-secondary: #ffffff; /* Secondary background color */
+  --bg-tertiary: rgba(255, 255, 255, 0.7); /* Overlay background */
+  --card-bg: rgba(255, 255, 255, 0.85); /* Card background */
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
   --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
   --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-50: #332e1a;
+    --primary-100: #403a26;
+    --primary-200: #665519; /* Primary button color in dark mode */
+    --primary-300: #997f27;
+    --primary-400: #ccaa33;
+    --primary-500: #ffd54f;
+    --primary-600: #ffdd76;
+    --primary-700: #ffe49d;
+    --primary-800: #ffecca;
+    --primary-900: #fff8e6;
+    --button-text: #ffecb3; /* Button text color in dark mode */
+    --text-primary: #f0f0f0; /* General text color in dark mode */
+    --text-secondary: #c0c0c0; /* Subtitle text color in dark mode */
+    --accent-green: #b7f397;
+    --accent-blue: #a8c7e0;
+    --bg-primary: #121212; /* Background color in dark mode */
+    --bg-secondary: #1e1e1e; /* Secondary background color in dark mode */
+    --bg-tertiary: rgba(30, 30, 30, 0.7); /* Overlay background in dark mode */
+    --card-bg: rgba(40, 40, 40, 0.85); /* Card background in dark mode */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+    --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  }
+}
 
 section h2 {
   font-size: 2.5rem;
@@ -44,6 +78,12 @@ section h2::after {
   height: 4px;
   background: var(--primary-400);
   border-radius: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  section h2 {
+    color: var(--text-primary);
+  }
 }
 
 .process-timeline {
@@ -106,6 +146,12 @@ section h2::after {
   position: relative;
   z-index: 1;
   transition: transform 0.3s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .icon-wrapper {
+    background: var(--bg-secondary);
+  }
 }
 
 .feature:hover .icon-wrapper {
@@ -234,6 +280,14 @@ section h2::after {
   -webkit-backdrop-filter: blur(30px);
 }
 
+@media (prefers-color-scheme: dark) {
+  .smart-features {
+    background: linear-gradient(rgba(30, 30, 30, 0.7), rgba(30, 30, 30, 0.3)), url('resources/mockups/mockuuups-phone-mockup-with-vegetables.jpeg');
+    background-size: cover;
+    background-position: center;
+  }
+}
+
 .feature-card {
   background: white;
   padding: 2rem;
@@ -252,10 +306,23 @@ section h2::after {
   overflow: hidden;
 }
 
+@media (prefers-color-scheme: dark) {
+  .feature-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
 .meal-config-card {
   background: linear-gradient(rgba(255, 255, 255, 0.0), rgba(255, 255, 255, 0.9)), url('resources/mealConfiguration.png');
   background-size: cover;
   background-position: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .meal-config-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/mealConfiguration.png');
+  }
 }
 
 .nutrition-card {
@@ -264,10 +331,22 @@ section h2::after {
   background-position: center;
 }
 
+@media (prefers-color-scheme: dark) {
+  .nutrition-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/nutritionInfo.png');
+  }
+}
+
 .time-saver-card {
   background: linear-gradient(rgba(255, 255, 255, 0.0), rgba(255, 255, 255, 0.9)), url('resources/timeSaver.png');
   background-size: cover;
   background-position: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .time-saver-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/timeSaver.png');
+  }
 }
 
 .food-waste-card {
@@ -276,16 +355,34 @@ section h2::after {
   background-position: center;
 }
 
+@media (prefers-color-scheme: dark) {
+  .food-waste-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/foodWaste.png');
+  }
+}
+
 .inspiration-card {
   background: linear-gradient(rgba(255, 255, 255, 0.0), rgba(255, 255, 255, 0.9)), url('resources/getInspiration.png');
   background-size: cover;
   background-position: center;
 }
 
+@media (prefers-color-scheme: dark) {
+  .inspiration-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/getInspiration.png');
+  }
+}
+
 .library-card {
   background: linear-gradient(rgba(255, 255, 255, 0.0), rgba(255, 255, 255, 0.9)), url('resources/libraryScreen.png');
   background-size: cover;
   background-position: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  .library-card {
+    background: linear-gradient(rgba(30, 30, 30, 0.0), rgba(30, 30, 30, 0.9)), url('resources/libraryScreen.png');
+  }
 }
 
 .meal-config-card h3, .meal-config-card p,
@@ -313,6 +410,12 @@ section h2::after {
 .feature-card:hover {
   transform: translateY(-10px);
   box-shadow: var(--shadow-xl);
+}
+
+@media (prefers-color-scheme: dark) {
+  .feature-card h3, .feature-card p {
+    color: var(--text-primary);
+  }
 }
 
 .shimmer {
@@ -371,6 +474,14 @@ section h2::after {
   -webkit-backdrop-filter: blur(3px);
 }
 
+@media (prefers-color-scheme: dark) {
+  .tab-btn {
+    background: rgba(26, 44, 0, 0.9);
+    border: 1px solid rgba(183, 243, 151, 0.3);
+    color: #b7f397;
+  }
+}
+
 .tab-btn:hover {
   box-shadow: var(--shadow-md);
 }
@@ -379,6 +490,13 @@ section h2::after {
   background: #F9FFED;
   color: #334C00;
   box-shadow: var(--shadow-md);
+}
+
+@media (prefers-color-scheme: dark) {
+  .tab-btn.active {
+    background: #263f00;
+    color: #b7f397;
+  }
 }
 
 .tab-content {
@@ -410,6 +528,13 @@ section h2::after {
   border: 1px solid rgba(255, 255, 255, 0.3);
 }
 
+@media (prefers-color-scheme: dark) {
+  .tab-item {
+    background: rgba(40, 40, 40, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
 .tab-item:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-lg);
@@ -428,7 +553,7 @@ section h2::after {
 
 /* Testimonials */
 .testimonials {
-  background: #F5F5F5;
+  background: var(--bg-primary);
 }
 
 .testimonial-carousel {
@@ -461,6 +586,12 @@ section h2::after {
   padding: 2rem;
   box-shadow: var(--shadow-lg);
   position: relative;
+}
+
+@media (prefers-color-scheme: dark) {
+  .testimonial-card {
+    background: var(--bg-secondary);
+  }
 }
 
 .quote-icon {
@@ -522,6 +653,13 @@ section h2::after {
   justify-content: center;
   cursor: pointer;
   transition: all 0.3s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .carousel-btn {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+  }
 }
 
 .carousel-btn:hover {
@@ -648,6 +786,13 @@ footer {
   padding: 4rem 0;
 }
 
+@media (prefers-color-scheme: dark) {
+  footer {
+    background: #1a2c00;
+    color: #b7f397;
+  }
+}
+
 .footer-content {
   display: flex;
   flex-direction: column;
@@ -704,9 +849,22 @@ nav a:hover {
   box-shadow: var(--shadow-md);
 }
 
+@media (prefers-color-scheme: dark) {
+  .social-link {
+    background: var(--bg-secondary);
+    color: #b7f397;
+  }
+}
+
 .social-link:hover {
   background: var(--primary-100);
   transform: translateY(-3px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .social-link:hover {
+    background: var(--primary-500);
+  }
 }
 
 .copyright {
@@ -867,10 +1025,11 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
   line-height: 1.5;
   color: var(--text-primary);
-  background-color: #F5F5F5;
+  background-color: var(--bg-primary);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .container {
@@ -889,6 +1048,12 @@ body {
   min-height: 100vh;
   backdrop-filter: blur(30px);
   -webkit-backdrop-filter: blur(30px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .bg-gradient {
+    background: linear-gradient(rgba(18, 18, 18, 0.4), rgba(0, 0, 0, 0.8)), url('resources/mockups/mockuuups-phone-mockup-with-vegetables.jpeg');
+  }
 }
 
 /* Food Icon Background Animation */
@@ -942,7 +1107,15 @@ body {
   transition: all 0.3s ease;
   background: rgba(255, 255, 255, 0.8);
   backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+@media (prefers-color-scheme: dark) {
+  .navbar {
+    background: rgba(30, 30, 30, 0.8);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  }
 }
 
 .navbar-container {
@@ -1028,6 +1201,12 @@ header::before {
   -webkit-backdrop-filter: blur(15px);
   z-index: 0;
   border-radius: 20px;
+}
+
+@media (prefers-color-scheme: dark) {
+  header::before {
+    background: rgba(18, 18, 18, 0.7);
+  }
 }
 
 .hero-content {
@@ -1147,15 +1326,35 @@ header::before {
   transition: all 0.3s ease;
 }
 
+@media (prefers-color-scheme: dark) {
+  .feature-pill {
+    background: #1a2c00;
+    border: 1px solid #b7f397;
+    color: #b7f397;
+  }
+}
+
 .feature-pill:hover {
   background: white;
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }
 
+@media (prefers-color-scheme: dark) {
+  .feature-pill:hover {
+    background: #263f00;
+  }
+}
+
 .feature-pill i {
   font-size: 1rem;
   color: #334C00 !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  .feature-pill i {
+    color: #b7f397 !important;
+  }
 }
 
 .hero-btns {
@@ -1372,7 +1571,7 @@ header::before {
 }
 
 .how-it-works {
-  background: #F5F5F5;
+  background: var(--bg-primary);
   position: relative;
   overflow: hidden;
   border-radius: 30px 30px 0 0;
@@ -1413,6 +1612,12 @@ header::before {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   width: 240px; /* Increased from 180px */
   flex-shrink: 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .step-item {
+    background: var(--bg-secondary);
+  }
 }
 
 .step-item:hover {
@@ -1498,6 +1703,12 @@ header::before {
   transition: transform 0.3s ease;
 }
 
+@media (prefers-color-scheme: dark) {
+  .step-icon-wrapper {
+    background: var(--bg-secondary);
+  }
+}
+
 .step-item:hover .step-icon-wrapper {
   transform: translateY(-5px);
 }
@@ -1575,6 +1786,7 @@ header::before {
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   color: var(--text-primary);
+  background-color: var(--bg-primary);
 }
 
 .standalone-page h1 {
@@ -1614,6 +1826,21 @@ header::before {
   margin-top: 2rem;
   color: #425E71;
   font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .standalone-page h1,
+  .standalone-page h2 {
+    color: var(--primary-500);
+  }
+
+  .standalone-page .back-link {
+    color: var(--primary-500);
+  }
+  
+  .standalone-page a {
+    color: var(--primary-500);
+  }
 }
 
 .app-store-badge {
