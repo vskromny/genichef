@@ -1,0 +1,46 @@
+{
+  "code": "DEMO",
+  "demo": true,
+  "name": "Demo Kitchen",
+  "handle": "@demo.kitchen",
+  "avatar": "avatar.jpg",
+  "bio": {
+    "en": "Weeknight dinners in about 30 minutes, mostly one pan, nothing fussy.",
+    "de": "Feierabendessen in etwa 30 Minuten, meist aus einer Pfanne, ohne Schnickschnack."
+  },
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/" },
+    { "label": "TikTok", "url": "https://www.tiktok.com/" },
+    { "label": { "en": "Website", "de": "Webseite" }, "url": "https://example.com/" }
+  ],
+  "offer": {
+    "en": "1 month of ReciPics Premium, free",
+    "de": "1 Monat ReciPics Premium, gratis"
+  },
+  "recipes": [
+    {
+      "title": { "en": "Lemon garlic chicken", "de": "Zitronen-Knoblauch-Hähnchen" },
+      "time": "30 min",
+      "image": "r1.jpg",
+      "source": "https://example.com/lemon-garlic-chicken"
+    },
+    {
+      "title": { "en": "Chickpea & veggie traybake with feta", "de": "Ofengemüse mit Kichererbsen und Feta" },
+      "time": "40 min",
+      "image": "r2.jpg",
+      "source": "https://example.com/chickpea-traybake"
+    },
+    {
+      "title": { "en": "Tomato basil pasta with burrata", "de": "Tomaten-Basilikum-Pasta mit Burrata" },
+      "time": "20 min",
+      "image": "r3.jpg",
+      "source": "https://example.com/tomato-burrata-pasta"
+    },
+    {
+      "title": { "en": "Berry overnight oats", "de": "Overnight Oats mit Beeren" },
+      "time": "5 min + overnight",
+      "image": "r4.jpg",
+      "source": "https://example.com/berry-overnight-oats"
+    }
+  ]
+}
