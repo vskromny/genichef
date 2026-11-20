@@ -96,6 +96,7 @@
       <p>The app does not show a tracking permission request and does not track you across other companies' apps and websites.</p>
       <h2>2a. Website and App Store button</h2>
       <p>Our website recipics.app is hosted on GitHub Pages (GitHub, Inc., USA). When you tap an App Store button on recipics.app, your browser first calls our backend at recipics-proxy.v-skromny.workers.dev (hosted by Cloudflare, Inc., USA; see sections 4 and 5), which immediately forwards you to the App Store. To find out which of two versions of our page leads to more App Store visits, our backend sends one event to PostHog (EU hosting region) that contains only the version of the button that was tapped (&ldquo;a&rdquo; or &ldquo;b&rdquo;). We send PostHog no IP address, user agent, cookie or other identifier. We set no cookies and store or read nothing on your device, and our code keeps no log of this request. Like any web host, Cloudflare technically receives your IP address and request data in order to deliver the redirect and may keep technical logs for a limited time under its own terms. Purpose and legal basis: aggregate measurement of our website (Art. 6(1)(f) GDPR; under Swiss law, our overriding private interest). Because no data on your device is accessed, no consent is required for this count. The App Store itself is operated by Apple under Apple&rsquo;s own privacy policy.</p>
+      <p><strong>Page views.</strong> To see which pages of recipics.app are visited and roughly where visitors come from, a short script on each page counts the page view without cookies. It sends only the page path (for example /recipe-scaler.html) and a coarse referrer category (for example &ldquo;Google&rdquo;, &ldquo;Bing&rdquo;, &ldquo;social media&rdquo;, &ldquo;other website&rdquo; or &ldquo;direct&rdquo;) to our backend at recipics-proxy.v-skromny.workers.dev, which passes them on to PostHog (EU hosting region). The full address of the page you came from, search terms and query parameters are never sent. We send PostHog no IP address, user agent, device identifier or cookie. We set no cookies, store nothing on your device, and our code keeps no log of this request; Cloudflare&rsquo;s technical handling is as described above. The script does not run if your browser sends a Do Not Track or Global Privacy Control signal. Purpose and legal basis: aggregate measurement of our website (Art. 6(1)(f) GDPR; under Swiss law, our overriding private interest).</p>
       <h2>3. Why we process it and legal basis</h2>
       <ul>
       <li><strong>Recipe generation, transcription, recipe import and assistant answers:</strong> to provide the app you requested (Art. 6(1)(b) GDPR).</li>
@@ -181,5 +182,29 @@
     <span class="cr">&copy; <span id="year">2026</span> ReciPics. All rights reserved. Not affiliated with or endorsed by TikTok or Meta.</span>
   </footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+// Cookieless page view count (row 1085): sends only the page path and a coarse referrer class. No cookie, no storage.
+(function () {
+  try {
+    var n = navigator, w = window;
+    if (n.webdriver || n.globalPrivacyControl === true || n.doNotTrack === '1' || n.doNotTrack === 'yes' || w.doNotTrack === '1' || !n.sendBeacon) return;
+    var p = location.pathname;
+    if (p === '/index.html') p = '/';
+    else if (p !== '/' && !/\.html$/.test(p)) p += '.html';
+    var h = '', r = 'direct';
+    try { h = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) { h = ''; r = 'other'; }
+    if (h && h !== location.hostname) {
+      if (/(^|\.)google\.[a-z.]+$|googlequicksearchbox/.test(h)) r = 'google';
+      else if (/(^|\.)bing\.com$/.test(h)) r = 'bing';
+      else if (/(^|\.)duckduckgo\.com$/.test(h)) r = 'duckduckgo';
+      else if (/(^|\.)ecosia\.org$/.test(h)) r = 'ecosia';
+      else if (/(^|\.)(yahoo|yandex|baidu|qwant|startpage|naver|seznam|ask|aol|search\.brave|perplexity|chatgpt|kagi|swisscows)\.[a-z.]+$/.test(h)) r = 'other_search';
+      else if (/(^|\.)(facebook|fb|instagram|twitter|x|t|linkedin|lnkd|pinterest|reddit|tiktok|youtube|threads|whatsapp|bsky|mastodon)\.[a-z.]+$/.test(h)) r = 'social';
+      else r = 'other';
+    }
+    n.sendBeacon('https://recipics-proxy.v-skromny.workers.dev/pv', JSON.stringify({ p: p, r: r }));
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

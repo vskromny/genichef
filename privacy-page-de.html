@@ -96,6 +96,7 @@
       <p>Die App zeigt keine Tracking-Abfrage und verfolgt Sie nicht über Apps und Websites anderer Unternehmen hinweg.</p>
       <h2>2a. Website und App-Store-Button</h2>
       <p>Unsere Website recipics.app wird auf GitHub Pages (GitHub, Inc., USA) gehostet. Wenn Sie auf recipics.app einen App-Store-Button antippen, ruft Ihr Browser zunächst unser Backend unter recipics-proxy.v-skromny.workers.dev auf (gehostet von Cloudflare, Inc., USA; siehe Abschnitte 4 und 5), das Sie sofort an den App Store weiterleitet. Um zu messen, welche von zwei Varianten unserer Seite mehr App-Store-Besuche bringt, sendet unser Backend ein Ereignis an PostHog (EU-Hosting-Region), das nur die angetippte Button-Variante enthält („a“ oder „b“). An PostHog übermitteln wir keine IP-Adresse, keinen User-Agent, kein Cookie und keine sonstige Kennung. Wir setzen keine Cookies und speichern oder lesen nichts auf Ihrem Gerät, und unser Code protokolliert diesen Aufruf nicht. Wie jeder Webhoster erhält Cloudflare technisch Ihre IP-Adresse und Anfragedaten, um die Weiterleitung auszuliefern, und kann technische Protokolle nach eigenen Bedingungen für begrenzte Zeit speichern. Zweck und Rechtsgrundlage: aggregierte Reichweitenmessung unserer Website (Art. 6 Abs. 1 lit. f DSGVO; nach Schweizer Recht unser überwiegendes privates Interesse). Da nicht auf Daten auf Ihrem Gerät zugegriffen wird, ist für diese Zählung keine Einwilligung erforderlich. Der App Store wird von Apple nach dessen eigener Datenschutzerklärung betrieben.</p>
+      <p><strong>Seitenaufrufe.</strong> Um zu sehen, welche Seiten von recipics.app aufgerufen werden und woher Besucher ungefähr kommen, zählt ein kurzes Skript auf jeder Seite den Seitenaufruf ohne Cookies. Es sendet nur den Pfad der Seite (zum Beispiel /rezept-umrechnen.html) und eine grobe Herkunftskategorie (zum Beispiel „Google“, „Bing“, „soziale Medien“, „andere Website“ oder „direkt“) an unser Backend unter recipics-proxy.v-skromny.workers.dev, das sie an PostHog (EU-Hosting-Region) weitergibt. Die vollständige Adresse der Seite, von der Sie kommen, Suchbegriffe und URL-Parameter werden nie übermittelt. An PostHog übermitteln wir keine IP-Adresse, keinen User-Agent, keine Gerätekennung und kein Cookie. Wir setzen keine Cookies, speichern nichts auf Ihrem Gerät, und unser Code protokolliert diesen Aufruf nicht; für Cloudflare gilt das oben Gesagte. Das Skript läuft nicht, wenn Ihr Browser ein Do-Not-Track- oder Global-Privacy-Control-Signal sendet. Zweck und Rechtsgrundlage: aggregierte Reichweitenmessung unserer Website (Art. 6 Abs. 1 lit. f DSGVO; nach Schweizer Recht unser überwiegendes privates Interesse).</p>
       <h2>3. Zwecke und Rechtsgrundlagen</h2>
       <ul>
       <li><strong>Rezepterstellung, Transkription, Rezeptimport und Antworten des Assistenten:</strong> Bereitstellung der von Ihnen gewünschten App (Art. 6 Abs. 1 lit. b DSGVO).</li>
@@ -181,5 +182,29 @@
     <span class="cr">&copy; <span id="year">2026</span> ReciPics. All rights reserved. Nicht mit TikTok oder Meta verbunden und nicht von ihnen unterstützt.</span>
   </footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+// Cookieless page view count (row 1085): sends only the page path and a coarse referrer class. No cookie, no storage.
+(function () {
+  try {
+    var n = navigator, w = window;
+    if (n.webdriver || n.globalPrivacyControl === true || n.doNotTrack === '1' || n.doNotTrack === 'yes' || w.doNotTrack === '1' || !n.sendBeacon) return;
+    var p = location.pathname;
+    if (p === '/index.html') p = '/';
+    else if (p !== '/' && !/\.html$/.test(p)) p += '.html';
+    var h = '', r = 'direct';
+    try { h = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) { h = ''; r = 'other'; }
+    if (h && h !== location.hostname) {
+      if (/(^|\.)google\.[a-z.]+$|googlequicksearchbox/.test(h)) r = 'google';
+      else if (/(^|\.)bing\.com$/.test(h)) r = 'bing';
+      else if (/(^|\.)duckduckgo\.com$/.test(h)) r = 'duckduckgo';
+      else if (/(^|\.)ecosia\.org$/.test(h)) r = 'ecosia';
+      else if (/(^|\.)(yahoo|yandex|baidu|qwant|startpage|naver|seznam|ask|aol|search\.brave|perplexity|chatgpt|kagi|swisscows)\.[a-z.]+$/.test(h)) r = 'other_search';
+      else if (/(^|\.)(facebook|fb|instagram|twitter|x|t|linkedin|lnkd|pinterest|reddit|tiktok|youtube|threads|whatsapp|bsky|mastodon)\.[a-z.]+$/.test(h)) r = 'social';
+      else r = 'other';
+    }
+    n.sendBeacon('https://recipics-proxy.v-skromny.workers.dev/pv', JSON.stringify({ p: p, r: r }));
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>

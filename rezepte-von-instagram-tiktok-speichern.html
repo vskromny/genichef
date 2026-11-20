@@ -112,5 +112,29 @@
     <span class="cr">&copy; <span id="year">2026</span> ReciPics. Alle Rechte vorbehalten. Nicht mit TikTok oder Meta verbunden und nicht von ihnen unterstützt.</span>
   </footer>
   <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+// Cookieless page view count (row 1085): sends only the page path and a coarse referrer class. No cookie, no storage.
+(function () {
+  try {
+    var n = navigator, w = window;
+    if (n.webdriver || n.globalPrivacyControl === true || n.doNotTrack === '1' || n.doNotTrack === 'yes' || w.doNotTrack === '1' || !n.sendBeacon) return;
+    var p = location.pathname;
+    if (p === '/index.html') p = '/';
+    else if (p !== '/' && !/\.html$/.test(p)) p += '.html';
+    var h = '', r = 'direct';
+    try { h = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) { h = ''; r = 'other'; }
+    if (h && h !== location.hostname) {
+      if (/(^|\.)google\.[a-z.]+$|googlequicksearchbox/.test(h)) r = 'google';
+      else if (/(^|\.)bing\.com$/.test(h)) r = 'bing';
+      else if (/(^|\.)duckduckgo\.com$/.test(h)) r = 'duckduckgo';
+      else if (/(^|\.)ecosia\.org$/.test(h)) r = 'ecosia';
+      else if (/(^|\.)(yahoo|yandex|baidu|qwant|startpage|naver|seznam|ask|aol|search\.brave|perplexity|chatgpt|kagi|swisscows)\.[a-z.]+$/.test(h)) r = 'other_search';
+      else if (/(^|\.)(facebook|fb|instagram|twitter|x|t|linkedin|lnkd|pinterest|reddit|tiktok|youtube|threads|whatsapp|bsky|mastodon)\.[a-z.]+$/.test(h)) r = 'social';
+      else r = 'other';
+    }
+    n.sendBeacon('https://recipics-proxy.v-skromny.workers.dev/pv', JSON.stringify({ p: p, r: r }));
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
