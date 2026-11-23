@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-itunes-app" content="app-id=6740248018">
+  <title>Politique de confidentialité — ReciPics</title>
+  <meta name="description" content="Comment ReciPics collecte, utilise et protège vos données.">
+  <link rel="canonical" href="https://recipics.app/privacy-page-fr.html">
+  <link rel="alternate" hreflang="en" href="https://recipics.app/privacy-page.html">
+  <link rel="alternate" hreflang="de" href="https://recipics.app/privacy-page-de.html">
+  <link rel="alternate" hreflang="fr" href="https://recipics.app/privacy-page-fr.html">
+  <link rel="alternate" hreflang="it" href="https://recipics.app/privacy-page-it.html">
+  <link rel="alternate" hreflang="es" href="https://recipics.app/privacy-page-es.html">
+  <link rel="icon" href="resources/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="resources/favicon.png">
+  <link href="fonts/fonts.css" rel="stylesheet">
+  <style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Nunito',system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#FFF8EC;color:#2A1E12;line-height:1.6;}
+  body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(rgba(180,130,60,.13) 1.4px,transparent 1.4px);background-size:28px 28px;opacity:.55;pointer-events:none;z-index:0;}
+  body::after{content:'';position:absolute;top:0;left:0;right:0;height:520px;background:radial-gradient(820px 420px at 85% -10%,rgba(255,176,46,.30),transparent 60%),radial-gradient(680px 420px at -8% 20%,rgba(124,150,40,.14),transparent 55%);pointer-events:none;z-index:0;}
+  a{color:inherit;}
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(20px,5vw,60px);background:rgba(255,248,236,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 30px -16px rgba(80,50,10,.28);}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;}
+  .brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 8px 18px -6px rgba(214,103,0,.5);}
+  .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
+  .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
+  .nav-links a{text-decoration:none;color:inherit;}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
+  .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
+  .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
+  .eff{color:#8a7860;font-weight:700;margin-top:8px;}
+  .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:26px;}
+  .card h2{font-family:'Shantell Sans',cursive;font-weight:700;font-size:23px;color:#2A1E12;margin:30px 0 8px;}
+  .card h2:first-child{margin-top:0;}
+  .card p{color:#5b4a38;margin:10px 0;font-weight:500;}
+  .card ul{margin:10px 0 10px 22px;color:#5b4a38;font-weight:500;}
+  .card li{margin:7px 0;}
+  .card a{color:#B04A00;font-weight:700;text-decoration:none;}
+  .back{display:inline-flex;align-items:center;gap:9px;margin-top:30px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;padding:14px 26px;border-radius:14px;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 16px 30px -12px rgba(214,103,0,.7);}
+  .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:34px clamp(20px,5vw,40px);max-width:1100px;margin:48px auto 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;}
+  .footer .fb{display:flex;align-items:center;gap:11px;}
+  .footer .fb img{width:38px;height:38px;border-radius:11px;}
+  .footer .fb span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:22px;}
+  .footer nav{display:flex;gap:26px;font-weight:700;color:#6B5847;font-size:15px;}
+  .footer nav a{text-decoration:none;color:inherit;}
+  .footer .cr{color:#6F604C;font-size:14px;font-weight:600;}
+  /* contact form */
+  .form-group{margin-bottom:18px;}
+  .form-group label{display:block;margin-bottom:7px;font-weight:800;color:#3B5A00;font-size:15px;}
+  .form-control{width:100%;padding:13px 16px;font-size:16px;font-family:'Nunito',sans-serif;background:#FFFDF8;border:1.5px solid #EFDFC4;border-radius:14px;transition:all .25s ease;color:#2A1E12;}
+  .form-control:focus{outline:none;border-color:#FF9A2E;box-shadow:0 0 0 4px rgba(255,154,46,.18);background:#fff;}
+  textarea.form-control{min-height:150px;resize:vertical;}
+  .submit-btn{cursor:pointer;border:none;font-family:'Nunito',sans-serif;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;padding:15px 30px;border-radius:14px;font-weight:800;font-size:17px;box-shadow:0 16px 30px -12px rgba(214,103,0,.7);}
+  .contact-info{margin-top:24px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+  .contact-method{display:flex;align-items:flex-start;gap:14px;background:#FFF8EC;border:1.5px solid #F4E6CE;border-radius:18px;padding:18px;}
+  .contact-icon{flex-shrink:0;width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#FFF1DC,#FFE7D2);display:flex;align-items:center;justify-content:center;font-size:22px;}
+  .contact-text{font-size:15px;color:#5b4a38;font-weight:600;}
+  .contact-text strong{display:block;color:#2A1E12;font-weight:800;margin-bottom:2px;}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}}
+  @media (max-width:560px){.contact-info{grid-template-columns:1fr;}.footer{justify-content:center;text-align:center;}}
+</style>
+  <!-- jsonld-884 -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "Politique de confidentialité", "item": "https://recipics.app/privacy-page-fr.html"}]}]}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="resources/appIcon.png" alt="ReciPics"><span>ReciPics</span></a>
+    <div class="nav-links">
+      <a href="index.html#how">Comment ça marche</a>
+      <a href="index.html#features">Fonctionnalités</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/apple-store/id6740248018?pt=10114007&ct=web-legal&mt=8">Obtenir l'app</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <span class="kicker">vos données, votre cuisine</span>
+    <h1>Politique de confidentialité</h1>
+    <p class="eff">S'applique à l'app ReciPics à partir de la version 3.7.19 (la section 10 décrit les versions antérieures). En vigueur à la publication de la version 3.7.19. La section 12 s'applique à partir du 16.11.2026. Dernière mise à jour : {{PUBLISH_DATE}}.</p>
+    <p class="eff">Cette traduction est fournie pour votre commodité. En cas de divergence, la <a href="privacy-page.html" hreflang="en">version anglaise</a> fait foi.</p>
+    <p class="eff"><a href="privacy-page.html" hreflang="en">English</a> · <a href="privacy-page-de.html" hreflang="de">Deutsch</a> · <a href="privacy-page-it.html" hreflang="it">Italiano</a> · <a href="privacy-page-es.html" hreflang="es">Español</a></p>
+    <div class="card">
+      <p>ReciPics s'engage à protéger votre vie privée. La présente politique de confidentialité explique quelles données l'app et nos services traitent, pourquoi, et quels sont vos droits. Les sections 1 à 10 s'appliquent aux utilisateurs de l'app ReciPics. La section 11 s'applique aux créateurs et aux contacts professionnels. La section 12 s'applique à l'outil web gratuit sur recipics.app.</p>
+      <h2>1. Responsable du traitement</h2>
+      <p>Vladimir Skromny, qui exploite ReciPics, Im Gässli 19, 8162 Steinmaur, Suisse, est le responsable du traitement. Contact : <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
+      <h2>2. Données que nous traitons</h2>
+      <p>ReciPics n'a ni compte ni identifiant de connexion. Nous ne vous demandons ni votre nom ni votre adresse e-mail dans l'app. L'app traite les données suivantes :</p>
+      <ul>
+      <li><strong>Images.</strong> Les images de l'appareil photo et de la photothèque que vous soumettez pour générer une recette sont envoyées à OpenAI via notre backend.</li>
+      <li><strong>Enregistrements vocaux.</strong> Les enregistrements que vous faites pour la saisie vocale sont envoyés à OpenAI via notre backend pour être transcrits. Le fichier d'enregistrement n'est conservé que temporairement sur votre appareil.</li>
+      <li><strong>Texte.</strong> Le texte que vous saisissez ou collez (ingrédients, descriptions de repas, texte de recette, questions à l'assistant de recettes) est envoyé à OpenAI via notre backend.</li>
+      <li><strong>Informations de profil (relatives à la santé).</strong> Si vous saisissez des allergies, des restrictions alimentaires ou des problèmes de santé (données de santé) dans un profil, ils peuvent être inclus dans la requête envoyée à OpenAI afin que les recettes correspondent à vos besoins. Il s'agit d'informations relatives à la santé, qui peuvent aussi révéler, par exemple, des convictions religieuses ou éthiques. Elles ne sont envoyées qu'après que vous avez donné votre consentement explicite dans l'app, et seules les informations nécessaires à la recette concernée sont incluses. L'app fonctionne sans ces saisies. Vous pouvez retirer votre consentement à tout moment dans l'app ; ces informations ne sont alors plus envoyées. Le nom du profil n'est pas envoyé.</li>
+      <li><strong>Liens de recettes.</strong> Un lien que vous importez (l'adresse web complète) est envoyé à notre backend pour extraire la recette.</li>
+      <li><strong>Données d'utilisation et de l'appareil (statistiques).</strong> Si les statistiques sont activées (voir section 3), l'app envoie à notre prestataire de statistiques PostHog : un identifiant aléatoire créé à l'installation (identifiant de l'appareil), les écrans et actions que vous utilisez (interactions avec le produit et autres données d'utilisation, par exemple étapes de l'onboarding, affichages du paywall, génération et import de recettes, utilisation de la liste de courses), les événements d'achat (historique d'achat : formule, prix, devise), le nombre de jetons gratuits utilisés, les types et codes d'erreur (données de diagnostic) et la durée de certaines actions (données de performance), le modèle de l'appareil, la version du système d'exploitation, la langue, le fuseau horaire, la taille de l'écran, le type de réseau (Wi-Fi ou cellulaire) et la version de l'app. Les données statistiques sont associées à cet identifiant d'installation aléatoire (un identifiant pseudonyme que l'étiquette de confidentialité d'Apple compte comme donnée liée à vous), et non à votre nom, à votre adresse e-mail ou à votre identifiant Apple. Nous n'envoyons aux statistiques ni les titres des recettes ni les domaines web des recettes importées, et l'app n'accède pas à la localisation de votre appareil. Les adresses IP peuvent être traitées par PostHog lors de l'envoi des événements, et PostHog peut en déduire une localisation approximative (par exemple le pays ou la ville).</li>
+      <li><strong>Attribution Apple Search Ads.</strong> Si vous avez installé l'app après avoir touché une annonce Search Ads, Apple fournit les identifiants de campagne, de groupe d'annonces et de mot-clé ainsi que des détails d'attribution associés, tels que l'identifiant de l'annonce, le type de conversion et le pays ou la région (catégorie de l'étiquette Apple : données publicitaires). Nous utilisons ces données publicitaires uniquement pour mesurer quelles annonces mènent à des installations et comment ces installations utilisent l'app. Nous stockons ces données publicitaires sur votre appareil et, si les statistiques sont activées, les ajoutons aux événements envoyés à PostHog.</li>
+      <li><strong>Achats.</strong> Les achats sont gérés par Apple (StoreKit). Nous ne recevons ni vos données de paiement ni votre identifiant Apple.</li>
+      <li><strong>Fichier de paramètres.</strong> Au démarrage, l'app demande un petit fichier de paramètres public (l'adresse de notre backend) à recipics.app, qui est hébergé sur GitHub Pages (GitHub, Inc., États-Unis). La requête ne contient aucun identifiant ni aucun contenu de l'app, hormis les données techniques que transporte toute requête web (adresse IP, nom et version de l'app, langue du système). L'hébergeur reçoit votre adresse IP et peut conserver des journaux techniques pendant une durée limitée selon ses propres conditions. Nous ne voyons ni ne stockons ces journaux.</li>
+      </ul>
+      <p>L'app n'affiche pas de demande d'autorisation de suivi et ne vous suit pas à travers les apps et sites web d'autres entreprises.</p>
+      <h2>2a. Site web et bouton App Store</h2>
+      <p>Notre site web recipics.app est hébergé sur GitHub Pages (GitHub, Inc., États-Unis). Lorsque vous touchez un bouton App Store sur recipics.app, votre navigateur appelle d'abord notre backend à l'adresse recipics-proxy.v-skromny.workers.dev (hébergé par Cloudflare, Inc., États-Unis ; voir sections 4 et 5), qui vous redirige immédiatement vers l'App Store. Pour savoir laquelle de deux versions de notre page mène à davantage de visites sur l'App Store, notre backend envoie à PostHog (région d'hébergement UE) un événement qui contient uniquement la version du bouton touché (&laquo;&nbsp;a&nbsp;&raquo; ou &laquo;&nbsp;b&nbsp;&raquo;). Nous n'envoyons à PostHog aucune adresse IP, aucun user agent, aucun cookie ni aucun autre identifiant. Nous ne déposons aucun cookie, ne stockons et ne lisons rien sur votre appareil, et notre code ne conserve aucun journal de cette requête. Comme tout hébergeur web, Cloudflare reçoit techniquement votre adresse IP et les données de la requête afin d'effectuer la redirection et peut conserver des journaux techniques pendant une durée limitée selon ses propres conditions. Finalité et base juridique : mesure agrégée de notre site web (art. 6, par. 1, let. f, RGPD ; en droit suisse, notre intérêt privé prépondérant). Comme aucune donnée de votre appareil n'est consultée, aucun consentement n'est requis pour ce comptage. L'App Store lui-même est exploité par Apple selon la propre politique de confidentialité d'Apple.</p>
+      <p><strong>Pages vues.</strong> Chaque page de recipics.app charge une minuscule image invisible depuis notre serveur à l'adresse recipics-pv.v-skromny.workers.dev. Cette requête nous indique uniquement quelle page a été vue, et nous comptons les vues par page et par jour. Il n'y a ni script ni cookie, rien n'est lu ni stocké sur votre appareil, et aucun référent (l'adresse de la page d'où vous venez) n'est envoyé. Nous transmettons uniquement le nom de la page à PostHog (région d'hébergement UE), sans adresse IP, user agent ni identifiant. Comme pour toute requête web, Cloudflare, Inc. (États-Unis ; voir sections 4 et 5), qui exploite ce serveur, traite votre adresse IP afin de délivrer l'image. Finalité et base juridique : mesure agrégée de l'utilisation de notre site web (art. 6, par. 1, let. f, RGPD ; en droit suisse, notre intérêt privé prépondérant). Les comptages stockés contiennent uniquement le nom de la page et le jour, aucune donnée personnelle ; ils sont conservés aussi longtemps que nous en avons besoin pour mesurer le site web (voir section 6). Si vous ne souhaitez pas que vos pages vues soient comptées, bloquez les images ou les requêtes tierces vers recipics-pv.v-skromny.workers.dev dans votre navigateur ou votre bloqueur de contenu.</p>
+      <h2>3. Pourquoi nous les traitons et base juridique</h2>
+      <ul>
+      <li><strong>Génération de recettes, transcription, import de recettes et réponses de l'assistant :</strong> pour fournir l'app que vous avez demandée (art. 6, par. 1, let. b, RGPD).</li>
+      <li><strong>Informations de profil relatives à la santé :</strong> uniquement avec votre consentement explicite (art. 9, par. 2, let. a, RGPD ; selon la loi fédérale suisse sur la protection des données, votre consentement exprès). Vous le donnez dans l'app avant le premier envoi de ces informations, et vous pouvez le retirer à tout moment.</li>
+      <li><strong>Statistiques (mesurer quelles fonctionnalités sont utilisées, détecter et corriger les problèmes) :</strong>
+      <ul>
+      <li>Dans l'UE/EEE (y compris l'Allemagne) et au Royaume-Uni, les statistiques sont désactivées par défaut. Elles ne démarrent qu'après votre acceptation dans l'app (art. 6, par. 1, let. a, RGPD ou UK GDPR et règles nationales sur l'accès aux informations sur votre appareil, telles que l'article 25 TDDDG en Allemagne et le PECR au Royaume-Uni). Vous pouvez retirer votre consentement à tout moment dans l'app sous Profile (l'icône de personne en haut à gauche de l'écran d'accueil) &gt; Privacy.</li>
+      <li>En Suisse, les statistiques sont activées par défaut, sur la base de notre intérêt légitime à améliorer l'app, et vous pouvez les désactiver à tout moment dans l'app sous Profile (l'icône de personne en haut à gauche de l'écran d'accueil) &gt; Privacy.</li>
+      <li>Dans les autres régions, les statistiques peuvent être désactivées dans l'app sous Profile (l'icône de personne en haut à gauche de l'écran d'accueil) &gt; Privacy.</li>
+      </ul></li>
+      <li><strong>Nous n'affichons pas de publicité dans l'app, nous n'utilisons pas vos données à des fins de ciblage publicitaire, nous ne les vendons pas et nous ne vous suivons pas à travers les apps et sites web d'autres entreprises.</strong></li>
+      </ul>
+      <h2>4. Destinataires et prestataires</h2>
+      <p>Les prestataires suivants reçoivent des données afin de fournir les fonctionnalités de l'app, pour notre compte ou selon leurs propres conditions :</p>
+      <ul>
+      <li><strong>OpenAI (États-Unis), notre sous-traitant en vertu d'un accord de traitement des données :</strong> reçoit les images, l'audio, le texte et, avec votre consentement, les informations de profil relatives à la santé, afin de générer des recettes et de transcrire la saisie vocale. Les données sont traitées pour fournir la fonctionnalité ; nos prestataires peuvent conserver des données pendant une durée limitée selon leurs propres conditions.</li>
+      <li><strong>Vercel (États-Unis) :</strong> héberge notre backend pour l'outil web (section 12). Il traite aussi les vidéos des liens Instagram et TikTok que vous importez : notre backend principal sur Cloudflare transmet le lien à Vercel. Vercel est également notre backend de secours : uniquement si nous basculons l'app hors de Cloudflare, il transmet les requêtes de l'app à OpenAI et gère l'import de recettes. Dans ce cas, il traite le contenu des requêtes et votre adresse IP afin de fournir la fonctionnalité, et notre backend y journalise, pour chaque requête d'image, un identifiant pseudonymisé de votre adresse IP (un hachage formé avec une clé secrète ; il s'agit toujours de données personnelles, mais l'adresse elle-même n'est pas stockée dans cette ligne de journal), le user agent de l'app, la route, le modèle, la taille de l'image et le résultat de la requête. Ces journaux ne sont conservés que peu de temps. Base juridique : notre intérêt légitime à prévenir les abus (art. 6, par. 1, let. f, RGPD) ; en droit suisse, notre intérêt privé prépondérant dans le même but. Nos prestataires peuvent conserver des données techniques pendant une durée limitée selon leurs propres conditions.</li>
+      <li><strong>Cloudflare (États-Unis) :</strong> héberge la partie de notre backend qui transmet les requêtes de l'app à OpenAI (y compris les images, la saisie vocale et le texte que vous envoyez), gère l'import de recettes (le lien que vous saisissez) et, sur notre site web, la redirection du bouton App Store (section 2a). Il traite techniquement la requête et votre adresse IP afin de la délivrer et peut conserver des données techniques pendant une durée limitée selon ses propres conditions ; notre code n'y conserve aucun journal.</li>
+      <li><strong>GitHub (États-Unis) :</strong> héberge notre site web recipics.app et le fichier de paramètres que l'app demande au démarrage. Il traite votre adresse IP afin de le délivrer et peut conserver des données techniques pendant une durée limitée selon ses propres conditions.</li>
+      <li><strong>Import de recettes :</strong> le lien que vous importez est traité par notre backend, qui récupère la page. Pour certaines sources, notre backend peut faire appel à Apify Technologies s.r.o. (République tchèque) et à un fournisseur de modèles d'IA.</li>
+      <li><strong>PostHog (région d'hébergement UE) :</strong> statistiques produit, si les statistiques sont activées. Il reçoit les événements et les données de l'appareil décrits à la section 2.</li>
+      <li><strong>Apple :</strong> attribution Search Ads (AdServices), achats sur l'App Store et services App Store et TestFlight.</li>
+      <li><strong>Google Workspace (Gmail) :</strong> correspondance d'assistance par e-mail.</li>
+      </ul>
+      <p>Nous ne vendons pas vos données.</p>
+      <h2>5. Transferts internationaux</h2>
+      <p>OpenAI, Vercel, Cloudflare, GitHub et d'autres prestataires peuvent traiter des données en dehors de la Suisse et de l'UE/EEE, en particulier aux États-Unis. Vercel Inc. est certifiée au titre des Data Privacy Frameworks UE–États-Unis et Suisse–États-Unis (registre consulté le 21.10.2026, statut Active), et les transferts vers Vercel reposent sur cette certification. Cloudflare, Inc. est certifiée au titre des Data Privacy Frameworks UE–États-Unis et Suisse–États-Unis (registre consulté le 16.11.2026, statut Active), et les transferts vers Cloudflare reposent sur cette certification. GitHub ne reçoit que les données techniques d'une requête web ordinaire (section 2) ; vous pouvez demander des informations sur les garanties qui s'y appliquent à <a href="mailto:hello@recipics.app">hello@recipics.app</a>. Nous avons conclu un accord de traitement des données avec OpenAI Ireland Ltd., en vertu duquel OpenAI agit en tant que notre sous-traitant. Lorsque OpenAI Ireland Ltd. transfère des données à des sociétés du groupe OpenAI ou à d'autres tiers en dehors de la Suisse et de l'EEE, elle le fait sur la base des clauses contractuelles types de l'UE ou d'une décision d'adéquation de l'UE. Nous ne nous appuyons pas sur le Data Privacy Framework pour OpenAI. OpenAI ne reçoit vos images, enregistrements vocaux et textes que lorsque vous lancez une fonctionnalité qui en a besoin, par exemple en touchant générer. Ce transfert est nécessaire à l'exécution de cette fonctionnalité pour vous (art. 49, par. 1, let. b, RGPD ; art. 17, al. 1, let. b, de la loi fédérale suisse sur la protection des données). Les informations de profil relatives à la santé ne sont envoyées qu'avec votre consentement explicite (section 3). Vous pouvez demander des informations sur ces transferts à <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
+      <h2>6. Stockage et conservation</h2>
+      <ul>
+      <li>Vos recettes, votre bibliothèque, votre liste de courses, vos profils et votre historique sont stockés sur votre appareil et ne sont pas synchronisés avec nous. Ils sont supprimés lorsque vous supprimez l'app. L'app conserve un historique limité et supprime les entrées les plus anciennes.</li>
+      <li>Les images, l'audio, le texte et les informations de profil sont traités pour fournir la fonctionnalité. Nos prestataires peuvent conserver des données pendant une durée limitée selon leurs propres conditions.</li>
+      <li>Les données statistiques ne sont conservées qu'aussi longtemps que nécessaire aux finalités décrites dans la présente politique.</li>
+      <li>Les e-mails d'assistance ne sont conservés qu'aussi longtemps que nécessaire pour vous répondre et documenter la correspondance.</li>
+      </ul>
+      <h2>7. Sécurité</h2>
+      <p>Les communications de l'app avec notre backend sont chiffrées pendant le transfert (HTTPS). Aucune mesure de sécurité n'est absolue.</p>
+      <h2>8. Vos droits et comment les exercer</h2>
+      <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, de portabilité des données (le cas échéant) et d'opposition au traitement fondé sur l'intérêt légitime, et vous pouvez retirer un consentement à tout moment. Selon la loi fédérale suisse sur la protection des données, vous disposez des droits correspondants (art. 25 ss).</p>
+      <p>Les données statistiques sont stockées sous un identifiant aléatoire qui n'est pas lié à votre nom ; nous ne pouvons donc normalement pas vous les attribuer. Désactiver les statistiques dans l'app sous Profile (l'icône de personne en haut à gauche de l'écran d'accueil) &gt; Privacy met fin à toute collecte ultérieure, et supprimer puis réinstaller l'app crée un nouvel identifiant aléatoire. Pour toute question ou demande concernant les données que nous détenons, écrivez à <a href="mailto:hello@recipics.app">hello@recipics.app</a>. Les données sur votre appareil peuvent être supprimées en supprimant l'app ou ses entrées dans l'app. Pour les données traitées par OpenAI ou d'autres prestataires, leurs propres conditions s'appliquent également (section 4).</p>
+      <p>Vous pouvez introduire une réclamation auprès d'une autorité de contrôle, par exemple le Préposé fédéral à la protection des données et à la transparence (PFPDT, edoeb.admin.ch) ou l'autorité de protection des données de votre pays de l'UE.</p>
+      <h2>9. Enfants</h2>
+      <p>ReciPics n'est pas destinée aux enfants de moins de 16 ans dans l'UE/EEE, ni aux enfants de moins de 13 ans ailleurs. Nous ne traitons pas sciemment de données d'enfants.</p>
+      <h2>10. Modifications de la présente politique et versions antérieures de l'app</h2>
+      <p>Nous pouvons mettre à jour la présente politique de confidentialité. La version en vigueur se trouve toujours sur cette page.</p>
+      <p>Cette version décrit l'app à partir de la version 3.7.19. Les versions antérieures de l'app fonctionnaient différemment : elles affichaient une demande d'autorisation de suivi, comprenaient un composant Google Firebase (configuré avec les statistiques désactivées), chargeaient des icônes de sites web depuis un service Google lorsque vous ouvriez l'écran d'import de recettes, envoyaient des statistiques dès le premier lancement sans choix d'acceptation ou de refus, y compris les titres et domaines web des recettes importées, et, plus anciennement encore, utilisaient un prestataire d'attribution tiers (AppsFlyer). Si vous utilisez une version antérieure, veuillez mettre l'app à jour.</p>
+      <h2>11. Créateurs et contacts professionnels (démarchage de partenariats)</h2>
+      <p>Cette section s'applique aux créateurs et aux entreprises que nous contactons au sujet d'un éventuel partenariat avec ReciPics. Elle ne s'applique pas aux utilisateurs de l'app (voir sections 1 à 10). Elle est fournie en vertu de l'article 14 du UK GDPR et du RGPD de l'UE et de l'article 19 de la loi fédérale suisse sur la protection des données (revDSG). Nous renvoyons également à cette notice dans notre premier message et, en tout état de cause, dans un délai d'un mois après l'obtention de vos données.</p>
+      <ul>
+      <li><strong>Responsable du traitement :</strong> Vladimir Skromny, qui exploite ReciPics, joignable à <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</li>
+      <li><strong>Ce que nous traitons :</strong> votre nom, votre pseudonyme public, l'adresse e-mail professionnelle ou de contact publique que vous indiquez sur votre profil, votre bio ou votre site web, les contenus publics que nous citons lorsque nous vous écrivons (par exemple des légendes ou des commentaires), l'historique de nos messages et vos réponses, ainsi que votre statut d'opposition.</li>
+      <li><strong>Provenance :</strong> votre propre profil, bio ou site web accessible au public (par exemple sur Instagram, TikTok ou YouTube). Nous n'achetons pas de données de contact.</li>
+      <li><strong>Pourquoi :</strong> pour vous contacter au sujet d'un partenariat autour de l'app ReciPics, et pour tenir un registre des contacts et des oppositions afin de ne plus vous écrire après que vous nous l'avez demandé.</li>
+      <li><strong>Base juridique :</strong> notre intérêt légitime à approcher des créateurs et des entreprises au sujet d'un partenariat qui promeut ReciPics (article 6, par. 1, let. f, UK GDPR / RGPD de l'UE). Selon la revDSG, le traitement est justifié par notre intérêt privé prépondérant dans le même but (article 31 revDSG). Nous mettons cet intérêt en balance avec vos droits, ne vous contactons qu'à une adresse professionnelle ou de contact publique, et cessons dès que vous vous y opposez.</li>
+      <li><strong>Durée de conservation :</strong> les contacts qui ne répondent pas sont supprimés 12 mois après notre dernier message ; si vous répondez, nous conservons la conversation uniquement tant que la discussion est active, puis pendant 12 mois au maximum. Si vous vous y opposez, nous ne conservons qu'une entrée de blocage minimale (votre pseudonyme et/ou votre adresse e-mail) afin de respecter votre demande ; notre intérêt légitime consiste à respecter votre opposition, et nous la conservons aussi longtemps que nécessaire à cette fin.</li>
+      <li><strong>Destinataires :</strong> nous ne vendons pas vos données. Elles sont traitées uniquement par les prestataires suivants, qui agissent sur nos instructions en tant que sous-traitants (ou, pour les plateformes sociales, selon leurs propres conditions) :
+      <ul>
+      <li>Google Ireland Limited / Google LLC (Gmail / Google Workspace) : envoi et stockage de nos e-mails.</li>
+      <li>Meta Platforms Ireland Limited (Instagram) : messages directs envoyés via Instagram. La plateforme les traite selon ses propres conditions.</li>
+      <li>TikTok Technology Limited (Irlande) / TikTok Pte. Ltd. : messages directs envoyés via TikTok. La plateforme les traite selon ses propres conditions.</li>
+      <li>Apify Technologies s.r.o. (République tchèque) : collecte d'informations de profil accessibles au public ainsi que de publications et commentaires publics, utilisées pour identifier les créateurs susceptibles de convenir à un partenariat.</li>
+      <li>Anthropic PBC (États-Unis) : assistance par IA pour évaluer l'adéquation d'un profil public et rédiger des messages, sur la base des informations publiques décrites ci-dessus.</li>
+      </ul></li>
+      <li><strong>Transferts internationaux :</strong> lorsqu'un prestataire est situé en dehors du Royaume-Uni, de l'UE/EEE ou de la Suisse, nous nous appuyons sur une décision d'adéquation ou sur des garanties. Google LLC déclare se conformer aux Data Privacy Frameworks UE–États-Unis et Suisse–États-Unis (policies.google.com/privacy/frameworks) ; les transferts vers Google aux États-Unis reposent donc sur ces cadres. Anthropic PBC (États-Unis) ne déclare pas de certification au titre du Data Privacy Framework ; son avenant relatif au traitement des données (Data Processing Addendum) intègre les clauses contractuelles types (modules deux et trois) ainsi qu'un avenant suisse, et nous nous appuyons sur ceux-ci. Les transferts vers l'UE/EEE, par exemple vers Apify en République tchèque, sont couverts par les constats d'adéquation entre ces territoires ; l'avenant relatif au traitement des données d'Apify indique qu'Apify peut transférer des données personnelles vers les États-Unis et vers ses propres sous-traitants, selon ses propres garanties de transfert. Pour Instagram (Meta) et TikTok, voir le paragraphe suivant. Vous pouvez demander une copie des garanties à <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</li>
+      <li><strong>Messages Instagram et TikTok :</strong> pour les messages que vous recevez ou envoyez via Instagram ou TikTok, ces plateformes traitent les données en tant que responsables du traitement indépendants selon leurs propres politiques de confidentialité, et non pour notre compte. Meta déclare transférer les données au moyen des clauses contractuelles types de la Commission européenne et publie une déclaration distincte relative aux Data Privacy Frameworks UE–États-Unis/Suisse–États-Unis ; TikTok déclare s'appuyer sur des décisions d'adéquation et des clauses contractuelles types (et, à défaut, sur l'article 49 du RGPD) et ne mentionne pas le Data Privacy Framework.</li>
+      <li><strong>Vos droits :</strong> vous pouvez nous demander l'accès à vos données, leur rectification, leur effacement ou la limitation du traitement. Vous pouvez vous opposer à tout moment à notre traitement pour des raisons tenant à votre situation particulière, et vous disposez d'un droit absolu d'opposition à la prospection directe, après quoi nous cesserons. Selon la revDSG, ces droits sont énoncés aux articles 25 et 32. La portabilité des données ne s'applique pas à ce traitement. Pour exercer l'un de ces droits ou pour vous y opposer, répondez simplement « stop » à n'importe lequel de nos messages ou écrivez à <a href="mailto:hello@recipics.app">hello@recipics.app</a>. Vous pouvez également introduire une réclamation auprès d'une autorité de contrôle : l'Information Commissioner's Office du Royaume-Uni (ico.org.uk), le Préposé fédéral à la protection des données et à la transparence (PFPDT, edoeb.admin.ch) ou l'autorité de protection des données de votre pays de l'UE. Nous ne procédons à aucune prise de décision automatisée ni à aucun profilage produisant des effets juridiques. En Suisse, vous pouvez également saisir un tribunal civil.</li>
+      </ul>
+      <h2 id="section-12">12. Outil web : recette à partir d'un lien (recipics.app)</h2>
+      <p>Sur recipics.app, vous pouvez saisir l'adresse web d'une page de recette et voir la recette publiée sur cette page.</p>
+      <p><strong>Ce qui se passe :</strong> votre navigateur envoie le lien que vous saisissez à notre backend, qui est hébergé par Vercel (États-Unis). Le backend récupère cette seule page et lit uniquement les données de recette structurées (schema.org) que le site web publie à l'intention des machines. Il vous montre le résultat une fois, accompagné d'un lien vers la source. Nous n'utilisons pas de modèle d'IA pour cela. Nous ne stockons ni le lien ni la recette. Le résultat n'a pas d'adresse web propre et n'est pas indexé par les moteurs de recherche. Le site web que vous avez saisi voit une requête provenant de notre serveur, et non votre adresse IP.</p>
+      <p><strong>Données que nous traitons :</strong> le lien que vous saisissez, uniquement pendant le traitement de votre requête ; votre adresse IP, qui est visible par notre hébergeur Vercel et est utilisée brièvement pour limiter le nombre de requêtes par jour. Vercel peut conserver des journaux techniques du serveur, y compris des adresses IP, pendant une durée limitée selon ses propres conditions. Nos propres journaux pour cet outil ne contiennent ni le lien ni votre adresse IP.</p>
+      <p><strong>Statistiques :</strong> pour chaque utilisation, nous enregistrons dans PostHog (région d'hébergement UE) un événement agrégé contenant uniquement le résultat (ok, non pris en charge, limité ou erreur) avec un code de raison technique, le domaine du site web pour les recherches réussies uniquement (par exemple example.com, et non le lien complet), votre langue et une étiquette technique fixe de notre service. L'événement ne contient ni adresse IP, ni lien, ni recette, ni aucun identifiant se rapportant à vous.</p>
+      <p><strong>Finalité et base juridique :</strong> fournir l'outil que vous avez demandé (art. 6, par. 1, let. b, RGPD), le protéger contre les abus et mesurer la fréquence de son utilisation (intérêt légitime, art. 6, par. 1, let. f, RGPD ; en droit suisse, notre intérêt privé prépondérant dans les mêmes buts).</p>
+      <p><strong>Cookies :</strong> la page de l'outil ne dépose aucun cookie et ne vous suit pas. Le bouton App Store quitte notre site ; les propres conditions d'Apple s'appliquent.</p>
+      <p><strong>Destinataires et transferts :</strong> Vercel (États-Unis), voir sections 4 et 5 ; PostHog, voir section 4.</p>
+      <p><strong>Vos droits :</strong> comme nous ne conservons ni le lien, ni la recette, ni votre adresse IP pour cet outil, il n'y a normalement rien à consulter ni à supprimer. Pour toute question, ou si vous êtes propriétaire ou auteur d'un site web et souhaitez qu'un site soit exclu de l'outil, écrivez à <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
+      <h2>13. Contact</h2>
+      <p>Pour toute demande relative à la protection des données, contactez-nous à <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
+    </div>
+    <a class="back" href="index.html">&#8592; Retour à l'accueil</a>
+  </div>
+  <footer class="footer">
+    <div class="fb"><img src="resources/appIcon.png" alt="ReciPics"><span>ReciPics</span></div>
+    <nav><a href="privacy-page-fr.html">Confidentialité</a><a href="terms-page.html">Conditions</a><a href="contact-page.html">Contact</a><a href="impressum.html">Mentions légales</a></nav>
+    <span class="cr">&copy; <span id="year">2026</span> ReciPics. All rights reserved. Non affilié à TikTok ou Meta et non approuvé par eux.</span>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<img src="https://recipics-pv.v-skromny.workers.dev/pv?p=privacy-page-fr" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+</body>
+</html>
