@@ -43,7 +43,11 @@
     #top{grid-template-columns:1fr!important;padding-top:104px!important;}
     #top>div:last-child{min-height:auto!important;margin-top:8px;}
     .g-stack{grid-template-columns:1fr!important;}
-    .g-half,[data-panel]{grid-template-columns:repeat(2,1fr)!important;}
+    /* minmax(0,1fr): plain 1fr grows to fit "Vegetarian", so the 320px columns were uneven (row 1869) */
+    .g-half{grid-template-columns:repeat(2,1fr)!important;}
+    [data-panel]{grid-template-columns:repeat(2,minmax(0,1fr))!important;}
+    [data-panel] h4{overflow-wrap:anywhere;}
+    [data-panel]>div{padding:24px 12px!important;}
     .hero-doodle{display:none!important;}
     [data-nav]{padding:12px 18px!important;}
   }
@@ -51,7 +55,7 @@
 @media (max-width:860px){.navlink{display:none!important;}}
 @media (max-width:640px){.nav-cta{display:none!important;}}
 /* 320px: with 24px card padding the 1fr panel columns grow past #rp and get clipped (row 1868) */
-@media (max-width:360px){[data-panel]>div{padding:16px!important;}}
+@media (max-width:360px){[data-panel]>div{padding:16px 10px!important;}}
 </style>
 </head>
 <body>
@@ -200,13 +204,13 @@
           <button data-tab="fitness" style="cursor:pointer;border:none;font-family:'Nunito',sans-serif;padding:12px 24px;border-radius:999px;font-weight:800;font-size:15px;background:#fff;color:#3B5A00;box-shadow:0 6px 16px -10px rgba(80,50,10,.4);transition:all .25s ease;">Fitness Goals</button>
         </div>
         <div data-panel="meal" style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;">
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127859;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Breakfast</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127859;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Break&shy;fast</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129386;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Lunch</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127837;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Dinner</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129473;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Desserts</h4></div>
         </div>
         <div data-panel="diet" style="display:none;grid-template-columns:repeat(4,1fr);gap:18px;">
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129382;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vegetarian</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129382;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vege&shy;tarian</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127793;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vegan</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129371;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Dairy-free</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127806;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Gluten-free</h4></div>
