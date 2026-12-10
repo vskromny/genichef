@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Recipe book: not made yet – ReciPics</title>
+  <meta name="description" content="We are thinking about a ReciPics recipe book. It does not exist yet; leave your e-mail to hear if we make it.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://recipics.app/book-interest.html">
+  <link rel="alternate" hreflang="en" href="https://recipics.app/book-interest.html">
+  <link rel="alternate" hreflang="de" href="https://recipics.app/book-interest-de.html">
+  <link rel="icon" href="resources/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="resources/favicon.png">
+  <link href="fonts/fonts.css" rel="stylesheet">
+  <style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Nunito',system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#FFF8EC;color:#2A1E12;line-height:1.6;min-height:100vh;}
+  body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(rgba(180,130,60,.13) 1.4px,transparent 1.4px);background-size:28px 28px;opacity:.55;pointer-events:none;z-index:0;}
+  body::after{content:'';position:absolute;top:0;left:0;right:0;height:520px;background:radial-gradient(820px 420px at 85% -10%,rgba(255,176,46,.30),transparent 60%),radial-gradient(680px 420px at -8% 20%,rgba(124,150,40,.14),transparent 55%);pointer-events:none;z-index:0;}
+  a{color:inherit;}
+  .wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:40px 20px 24px;}
+  .brand{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;text-align:center;}
+  .brand img{width:84px;height:84px;border-radius:22px;box-shadow:0 12px 26px -8px rgba(214,103,0,.55);}
+  .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:30px;color:#2A1E12;line-height:1.1;}
+  .tag{text-align:center;color:#5b4a38;font-weight:600;font-size:17px;margin-top:8px;}
+  .btns{display:flex;flex-direction:column;gap:14px;margin-top:28px;}
+  .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 20px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
+  .btn small{display:block;font-size:14px;font-weight:700;margin-top:3px;}
+  .btn-app{background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
+  .btn-app small{color:#3d2a14;}
+  .btn-book{background:#fff;color:#2A1E12;border:2px solid #E8C99A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
+  .btn-book small{color:#6B5847;}
+  .btn:focus-visible,.lang a:focus-visible,.card a:focus-visible,.footer a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
+  .lang{text-align:center;margin-top:18px;font-weight:700;color:#766450;}
+  .lang a{display:inline-block;padding:11px 8px;min-height:44px;}
+  .kicker{display:block;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;margin-top:22px;}
+  h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(28px,7.4vw,38px);line-height:1.12;text-align:center;margin-top:2px;}
+  .lead{font-size:18px;color:#4a3a2a;font-weight:600;margin-top:14px;}
+  .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:24px 20px;box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:22px;}
+  .card h2{font-family:'Shantell Sans',cursive;font-weight:700;font-size:21px;color:#2A1E12;margin-bottom:6px;}
+  .card p{color:#5b4a38;margin:8px 0;font-weight:500;}
+  .card ul{margin:8px 0 4px 20px;color:#5b4a38;font-weight:500;}
+  .card li{margin:6px 0;}
+  .card a{color:#B04A00;font-weight:700;text-decoration:none;}
+  label{display:block;font-weight:800;margin-top:6px;}
+  input[type=email]{display:block;width:100%;min-height:52px;margin-top:8px;padding:12px 14px;border:2px solid #E8C99A;border-radius:14px;font:inherit;font-size:17px;color:#2A1E12;background:#FFFDF8;}
+  button{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:12px;border:0;border-radius:16px;font:inherit;font-weight:800;font-size:18px;color:#2A1E12;background:linear-gradient(135deg,#FF9A2E,#FF7A00);box-shadow:0 16px 32px -12px rgba(214,103,0,.8);cursor:pointer;}
+  button[disabled]{opacity:.6;cursor:default;}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .fine{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
+  .msg{font-weight:700;margin-top:12px;}
+  .msg.ok{color:#3B5A00;}
+  .msg.err{color:#A32D00;}
+  .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:22px 20px 30px;max-width:520px;margin:30px auto 0;text-align:center;}
+  .footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;font-weight:700;color:#6B5847;font-size:15px;}
+  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;}
+  .footer .cr{display:block;color:#766450;font-size:14px;font-weight:600;margin-top:6px;}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="links.html"><img src="resources/appIcon.png" alt="" width="84" height="84"><span>ReciPics</span></a>
+    <span class="kicker">Recipe book</span>
+    <h1>The ReciPics recipe book doesn’t exist yet</h1>
+    <p class="lead">We’re thinking about a short recipe book as a PDF, at a planned price of USD 7. Before we make it, we want to know if anyone would want it. Your tap has already been counted, thank you.</p>
+    <div class="card">
+      <h2>Want to hear if we make it?</h2>
+      <form id="f" novalidate>
+        <label for="email">Your e-mail address</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <button id="b" type="submit">Tell me if it happens</button>
+        <p id="m" class="msg" role="status" aria-live="polite"></p>
+      </form>
+      <noscript><p class="fine">This form needs JavaScript. You can also write to <a href="mailto:hello@recipics.app">hello@recipics.app</a> with the subject “Recipe book”.</p></noscript>
+      <p class="fine">We use your address only to write to you once about this book. Details in the <a href="privacy-page.html#book-interest">privacy policy, section 13</a>.</p>
+    </div>
+    <div class="card">
+      <h2>To be clear</h2>
+      <ul>
+        <li>There is no book yet. Nothing is for sale, there is no pre-order and no payment.</li>
+        <li>We count interest until 12.01.2027.</li>
+        <li>If we make the book, we write to you once to tell you. No newsletter, no other mail.</li>
+        <li>If we don’t make it, we delete your address. In any case, every address is deleted by 31.03.2027 at the latest.</li>
+        <li>To have your address removed earlier, write to <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What it could be</h2>
+      <p>Everyday recipes in one PDF, written with AI assistance and checked by us. The content isn’t final.</p>
+    </div>
+    <p class="lang"><a href="links.html">&#8592; Back</a> · <a href="book-interest-de.html" hreflang="de">Deutsch</a></p>
+  </main>
+  <script>
+  (function(){
+    var f=document.getElementById('f'),e=document.getElementById('email'),b=document.getElementById('b'),m=document.getElementById('m');
+    var T={ok:'Thanks, you’re on the list. We’ll write once, only about the book.',err:'That didn’t work. Please check the address and try again later.',sending:'Sending…',btn:'Tell me if it happens'};
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var v=e.value.trim();
+      m.className='msg';m.textContent='';
+      if(!/^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(v)){m.className='msg err';m.textContent=T.err;e.focus();return;}
+      b.disabled=true;b.textContent=T.sending;
+      fetch('https://recipics-proxy.v-skromny.workers.dev/api/book-interest',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,lang:'en',website:document.getElementById('website').value})})
+        .then(function(r){return r.json().catch(function(){return {ok:false};});})
+        .then(function(j){
+          if(j&&j.ok){m.className='msg ok';m.textContent=T.ok;e.value='';e.disabled=true;b.style.display='none';}
+          else{m.className='msg err';m.textContent=T.err;b.disabled=false;b.textContent=T.btn;}
+        })
+        .catch(function(){m.className='msg err';m.textContent=T.err;b.disabled=false;b.textContent=T.btn;});
+    });
+  })();
+  </script>
+  <footer class="footer">
+    <nav><a href="privacy-page.html">Privacy</a><a href="terms-page.html">Terms</a><a href="contact-page.html">Contact</a><a href="impressum.html">Legal notice</a></nav>
+    <span class="cr">&copy; 2026 ReciPics</span>
+  </footer>
+<img src="https://recipics-pv.v-skromny.workers.dev/pv?p=book-interest" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+</body>
+</html>
