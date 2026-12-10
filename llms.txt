@@ -51,7 +51,7 @@
 - [ReciMe-Alternative fürs iPhone: ReciPics vs. ReciMe (2026) – ReciPics](https://recipics.app/recime-alternative-deutsch.html): ReciPics vs. ReciMe: Geräte, Preise, Import, Einkaufsliste. ReciPics läuft auf dem iPhone ab iOS 26, ReciMe auch auf iPad, Mac, Android und im Web.
 - [Paprika-Alternative fürs iPhone: ReciPics vs. Paprika (2026) – ReciPics](https://recipics.app/paprika-alternative-deutsch.html): ReciPics vs. Paprika 4: Geräte, Preise, Import, Kochmodus. ReciPics läuft auf dem iPhone ab iOS 26, Paprika auch auf iPad, Mac, Android und Windows.
 - [Kochmodus iPhone: Display beim Kochen anlassen](https://recipics.app/kochmodus-iphone.html): iPhone-Display beim Kochen anlassen: automatische Sperre auf „Nie“ stellen, oder ReciPics nutzen. Dort bleibt das Display nur an, solange ein Rezept offen ist, und die Schritte werden vorgelesen.
-- [Rezepte verwalten mit der App: Rezeptverwaltung fürs iPhone](https://recipics.app/rezepte-verwalten-app.html): Rezepte in Lesezeichen, Screenshots, Reels und auf Karteikarten? In einem iPhone-Kochbuch nach Mahlzeit sortiert und nach Name, Zutat oder Küche durchsuchbar. Keine eigenen Ordner oder Tags.
+- [Rezeptverwaltung App fürs iPhone: Rezeptsammlung ordnen](https://recipics.app/rezepte-verwalten-app.html): Rezepte in Lesezeichen, Screenshots, Reels und auf Karteikarten? In einem iPhone-Kochbuch nach Mahlzeit sortiert und nach Name, Zutat oder Küche durchsuchbar. Keine eigenen Ordner oder Tags.
 - [Zutaten ersetzen: gängiger Ersatz](https://recipics.app/zutaten-ersetzen.html): Gängiger Ersatz für Buttermilch, Schmand, Backpulver, Sahne, Ei beim Backen, Hefe und mehr. In ReciPics zeigen viele Rezepte ausserdem Alternativen für ihre eigenen Zutaten. Für iPhone.
 
 ## Optional
