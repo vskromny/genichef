@@ -34,7 +34,7 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
   .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
   .nav-links a{text-decoration:none;color:inherit;}
-  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .nav-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
   .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
   .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
   .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
@@ -60,7 +60,7 @@
   .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
   .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
-  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
   .sub{font-family:'Shantell Sans',cursive;font-weight:700;font-size:clamp(20px,3vw,24px);color:#3B5A00;line-height:1.25;margin-top:10px;}
   .wrap .lead{margin-top:10px;}
@@ -98,7 +98,8 @@
   .result:focus{outline:none;}
   .result:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .result .legal{border-top:1.5px dashed #E8D4B2;margin-top:22px;padding-top:6px;}
-  </style>
+    @media (max-width:360px){.nav-cta{padding:11px 14px;min-height:44px;font-size:14px;gap:6px;}.brand{gap:8px;}.brand img{width:36px;height:36px;}}
+</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "en", "description": "Links, posts and photos, together in one cookbook. One recipe on a blog, one in a reel, one on a card in the kitchen drawer: paste the link or snap a photo, and ReciPics saves it to your cookbook on your iPhone. Your collection stays together, ready when you want to cook.", "url": "https://recipics.app/recipe-saver-app.html", "installUrl": "https://apps.apple.com/app/apple-store/id6740248018?pt=10114007&ct=keeper-en&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "An app to save recipes from links, reels and cards", "item": "https://recipics.app/recipe-saver-app.html"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is a recipe saver app?", "acceptedAnswer": {"@type": "Answer", "text": "An app that holds the recipes you collect from different places; some people call it a recipe keeper. In ReciPics you add a recipe by link or by photo, and it is saved with ingredients, amounts and steps, so you can search it, change it and cook from it."}}, {"@type": "Question", "name": "Do I have to type up recipes from cards or books?", "acceptedAnswer": {"@type": "Answer", "text": "No. Take a photo of the card or the page and ReciPics reads the text. Go through the amounts afterwards, especially on handwritten cards, because AI can misread them."}}, {"@type": "Question", "name": "How do I pass a saved recipe on to a friend?", "acceptedAnswer": {"@type": "Answer", "text": "Open the recipe and share it as text or PDF. Your friend can read it without the app."}}]}]}</script>
 </head>
 <body>

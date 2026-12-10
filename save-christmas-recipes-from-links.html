@@ -34,7 +34,7 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
   .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
   .nav-links a{text-decoration:none;color:inherit;}
-  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .nav-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
   .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
   .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
   .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
@@ -60,7 +60,7 @@
   .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
   .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
-  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
   .sub{font-family:'Shantell Sans',cursive;font-weight:700;font-size:clamp(20px,3vw,24px);color:#3B5A00;line-height:1.25;margin-top:10px;}
   .wrap .lead{margin-top:10px;}
@@ -98,7 +98,8 @@
   .result:focus{outline:none;}
   .result:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .result .legal{border-top:1.5px dashed #E8D4B2;margin-top:22px;padding-top:6px;}
-  </style>
+    @media (max-width:360px){.nav-cta{padding:11px 14px;min-height:44px;font-size:14px;gap:6px;}.brand{gap:8px;}.brand img{width:36px;height:36px;}}
+</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "en", "description": "From recipe sites and blogs, without the ads. The roast, the Stollen, the cookies and the mulled wine are spread across a dozen tabs. Paste each link into ReciPics and the recipe lands in one cookbook on your iPhone, ready for the holidays.", "url": "https://recipics.app/save-christmas-recipes-from-links.html", "installUrl": "https://apps.apple.com/app/apple-store/id6740248018?pt=10114007&ct=web-xmas-link-en&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "Save all your Christmas recipes in one place", "item": "https://recipics.app/save-christmas-recipes-from-links.html"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "When should I start saving Christmas recipes?", "acceptedAnswer": {"@type": "Answer", "text": "Whenever you come across them. If you save recipes in November as you find them, the whole menu is in one cookbook by December, and you can add the ingredients to your grocery list before the big shop."}}, {"@type": "Question", "name": "Can I save Christmas recipes from Instagram or TikTok too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Copy the link of the post or video and paste it into ReciPics. The app reads the recipe from the caption and, if there is none, tries the video; such recipes are marked “Extracted from the video — check quantities”."}}, {"@type": "Question", "name": "How does the family cook from the same recipes?", "acceptedAnswer": {"@type": "Answer", "text": "Share a recipe as text or PDF, for example the Stollen or the roast, so everyone works from the same version. Family recipes on old handwritten cards can be photographed: see Save your family's Christmas cookie recipes."}}]}]}</script>
 </head>
 <body>
