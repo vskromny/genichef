@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-itunes-app" content="app-id=6740248018">
+  <title>Recipe organizer app for iPhone: sort and find every recipe – ReciPics</title>
+  <meta name="description" content="Recipes in bookmarks, screenshots, reels and on cards? Keep them in one iPhone cookbook, sorted by meal category and searchable by name, ingredient or cuisine.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://recipics.app/recipe-organizer-app.html">
+  <link rel="alternate" hreflang="de" href="https://recipics.app/rezepte-verwalten-app.html">
+  <link rel="alternate" hreflang="en" href="https://recipics.app/recipe-organizer-app.html">
+  <link rel="alternate" hreflang="x-default" href="https://recipics.app/recipe-organizer-app.html">
+  <meta property="og:title" content="Recipe organizer app for iPhone: sort and find every recipe – ReciPics">
+  <meta property="og:description" content="Recipes in bookmarks, screenshots, reels and on cards? Keep them in one iPhone cookbook, sorted by meal category and searchable by name, ingredient or cuisine.">
+  <meta property="og:image" content="https://recipics.app/resources/og/og-digital-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recipe organizer app for iPhone: sort and find every recipe – ReciPics">
+  <meta name="twitter:image" content="https://recipics.app/resources/og/og-digital-en.jpg">
+  <meta property="og:url" content="https://recipics.app/recipe-organizer-app.html">
+  <link rel="icon" href="resources/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="resources/favicon.png">
+  <link href="fonts/fonts.css" rel="stylesheet">
+  <style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{font-family:'Nunito',system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#FFF8EC;color:#2A1E12;line-height:1.6;}
+  body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(rgba(180,130,60,.13) 1.4px,transparent 1.4px);background-size:28px 28px;opacity:.55;pointer-events:none;z-index:0;}
+  body::after{content:'';position:absolute;top:0;left:0;right:0;height:520px;background:radial-gradient(820px 420px at 85% -10%,rgba(255,176,46,.30),transparent 60%),radial-gradient(680px 420px at -8% 20%,rgba(124,150,40,.14),transparent 55%);pointer-events:none;z-index:0;}
+  a{color:inherit;}
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px clamp(20px,5vw,60px);background:rgba(255,248,236,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 8px 30px -16px rgba(80,50,10,.28);}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;}
+  .brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 8px 18px -6px rgba(214,103,0,.5);}
+  .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
+  .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
+  .nav-links a{text-decoration:none;color:inherit;}
+  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
+  .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
+  .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
+  .eff{color:#766450;font-weight:700;margin-top:8px;}
+  .eff a{display:inline-block;padding:11px 0;}
+  .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:clamp(24px,4vw,44px);box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:26px;}
+  .card h2{font-family:'Shantell Sans',cursive;font-weight:700;font-size:23px;color:#2A1E12;margin:30px 0 8px;}
+  .card h2:first-child{margin-top:0;}
+  .card h3{font-weight:800;font-size:17px;margin-top:20px;color:#2A1E12;}
+  .card p{color:#5b4a38;margin:10px 0;font-weight:500;}
+  .card ul{margin:10px 0 10px 22px;color:#5b4a38;font-weight:500;}
+  .card li{margin:7px 0;}
+  .card ol{margin:10px 0 10px 22px;color:#5b4a38;font-weight:600;}
+  .card ol li{margin:8px 0;}
+  .card a{color:#B04A00;font-weight:700;text-decoration:none;}
+  .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:34px clamp(20px,5vw,40px);max-width:1100px;margin:48px auto 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:18px;}
+  .footer .fb{display:flex;align-items:center;gap:11px;}
+  .footer .fb img{width:38px;height:38px;border-radius:11px;}
+  .footer .fb span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:22px;}
+  .footer nav{display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:700;color:#6B5847;font-size:15px;}
+  .footer nav a{text-decoration:none;color:inherit;}
+  .footer .cr{color:#766450;font-size:14px;font-weight:600;}
+  .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
+  .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
+  .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+  .card a:focus-visible,.cta:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
+  .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px;}
+  .shots figure{margin:0;}
+  .shots img{width:100%;height:auto;border-radius:22px;border:1.5px solid #F4E6CE;box-shadow:0 14px 30px -18px rgba(80,50,10,.45);display:block;}
+  .shots figcaption{font-size:14px;color:#6B5847;font-weight:700;margin-top:8px;text-align:center;}
+  .swaps{width:100%;border-collapse:collapse;margin-top:10px;font-size:16px;color:#5b4a38;}
+  .swaps th,.swaps td{text-align:left;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid #F4E6CE;}
+  .swaps thead th{font-size:14px;color:#6B5847;text-transform:uppercase;letter-spacing:.04em;}
+  .swaps tbody th{font-weight:800;color:#2A1E12;width:38%;}
+  .swaps td{font-weight:600;}
+  @media (max-width:640px){.shots{grid-template-columns:1fr 1fr;}.shots figure:nth-child(3){display:none;}.swaps tbody th{width:42%;}}
+  .steps4 li{margin:12px 0;}
+  .steps4 strong{color:#2A1E12;}
+  .cross{background:#FFF3DE;border:1.5px solid #F4E6CE;border-radius:14px;padding:12px 16px;}
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "en", "description": "Recipes in bookmarks, screenshots, reels and on cards? Keep them in one iPhone cookbook, sorted by meal category and searchable by name, ingredient or cuisine.", "url": "https://recipics.app/recipe-organizer-app.html", "installUrl": "https://apps.apple.com/app/id6740248018?pt=10114007&ct=web-organizer-en&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "Recipe organizer app", "item": "https://recipics.app/recipe-organizer-app.html"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "What is a recipe organizer app?", "acceptedAnswer": {"@type": "Answer", "text": "An app that keeps the recipes you collect from different places in one list you can sort and search; some people call it a recipe keeper app. In ReciPics each recipe is saved with ingredients, amounts and steps, sorted by meal category and found again by name, ingredient or cuisine."}}, {"@type": "Question", "name": "Can I make my own folders or tags?", "acceptedAnswer": {"@type": "Answer", "text": "No. ReciPics sorts recipes into meal categories, and you can move a recipe to another one. There are no custom folders or tags. To pull together recipes across categories, search for an ingredient or a cuisine, for example “lentils” or “Thai”."}}, {"@type": "Question", "name": "Can I bring in the recipes I already saved?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, one at a time. Paste each bookmarked link, share a post or page from another app with the Share button, or pick a screenshot or photo from your library. There is no bulk import from other recipe apps. Some websites don’t allow importing, and private Instagram or TikTok accounts can’t be imported."}}, {"@type": "Question", "name": "Where are my recipes stored?", "acceptedAnswer": {"@type": "Answer", "text": "In ReciPics on your iPhone. There is no account and no sync between devices. To give a recipe to someone, share it as text or PDF."}}, {"@type": "Question", "name": "Is ReciPics only for iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ReciPics is an iPhone app for iOS 26 or later. There is no Android or web version."}}]}]}</script>
+</head>
+<body>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="resources/appIcon.png" alt="ReciPics"><span>ReciPics</span></a>
+    <div class="nav-links">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#features">Features</a>
+      <a class="nav-cta" href="https://recipics-proxy.v-skromny.workers.dev/go/web-organizer-en">Get ReciPics</a>
+    </div>
+  </div>
+  <main class="wrap">
+    <span class="kicker">Organize your recipes</span>
+    <h1>Recipe organizer app: sort the recipes you already&nbsp;have</h1>
+    <p class="lead">Bookmarks in the browser, screenshots among your photos, saved reels, a drawer of cards: a recipe organizer app puts all of it in one place you can sort and search. In ReciPics every recipe goes into one cookbook on your iPhone, gets a meal category such as breakfast, dinner or dessert, and is easy to find again by name, ingredient or cuisine.</p>
+    <a class="cta" href="https://recipics-proxy.v-skromny.workers.dev/go/web-organizer-en">View on the App Store</a>
+    <p class="eff"><a href="rezepte-verwalten-app.html" hreflang="de">Deutsch</a></p>
+    <div class="shots">
+      <figure><img src="resources/cookbook.jpg" width="460" height="1000" alt="ReciPics Cookbook tab: recent recipes on top, then Meal Categories with the number of recipes in each"><figcaption>1. Sorted by meal category</figcaption></figure>
+      <figure><img src="resources/meal-planner.jpg" width="460" height="1000" alt="ReciPics Meal Planner: one week with recipes on breakfast, lunch and dinner" loading="lazy"><figcaption>2. Planned for the week</figcaption></figure>
+      <figure><img src="resources/grocery-list.jpg" width="460" height="1000" alt="ReciPics Grocery List: the ingredients of one recipe grouped under its name, each with a tick circle" loading="lazy"><figcaption>3. On the grocery list</figcaption></figure>
+    </div>
+    <p class="note">Real screens from the app, with sample recipes.</p>
+    <div class="card">
+      <h2>Organize your recipes in four steps</h2>
+      <ol class="steps4">
+        <li><strong>Bring them in.</strong> Paste a link from a recipe website, Instagram or TikTok, <a href="save-recipe-on-iphone.html">use the Share button</a> in another app, or take a photo of a card or cookbook page. Old screenshots work too: <a href="screenshot-to-recipe.html">pick one from your photos</a>. Recipes come in one at a time.</li>
+        <li><strong>Check the category.</strong> Each new recipe gets a meal category: Breakfast, Brunch, Lunch, Dinner, Snack, Dessert or Drinks. If ReciPics can’t tell, the recipe has no category until you pick one; you still find it under Recent and in search. To move a recipe, touch and hold it in the Cookbook, or open it and choose ··· &gt; Category.</li>
+        <li><strong>Pick a view.</strong> The ··· button in the Cookbook switches between Shelves (recently added on top, then a row for each category), Gallery (a photo grid) and List. In Gallery and List, chips filter by category and show how many recipes each one holds. Swipe sideways to move between categories, and sort by Recently Added, Name or Meal Type.</li>
+        <li><strong>Find any recipe.</strong> In the Search tab, choose Cookbook and type a recipe name, an ingredient (“lentils”), a cuisine (“Thai”) or a word from the description. Matching words are highlighted. The same search also covers your meal plan and grocery list.</li>
+      </ol>
+      <h2>From the shelf to the stove</h2>
+      <ul>
+        <li>Open a recipe, tick off ingredients as you cook and have the steps read aloud. <a href="cook-mode-iphone.html">Cook mode on iPhone</a></li>
+        <li>Switch servings between 1x, 2x and 4x.</li>
+        <li>Edit ingredients and steps if something was misread or you changed the recipe.</li>
+        <li>··· &gt; Add to Meal Planner puts the recipe on a day and a meal. <a href="meal-planner-app.html">Meal planner app</a></li>
+        <li>··· &gt; Add to Grocery List adds its ingredients, grouped under the recipe’s name. Tick them off in the shop and share the list as text or PDF. <a href="grocery-list-from-recipes.html">Grocery list from your recipes</a></li>
+        <li>Recipes saved from a link keep it: ··· &gt; Link &gt; Open link takes you back to the original page.</li>
+        <li>Share a recipe as text or PDF, or print it.</li>
+      </ul>
+      <p>ReciPics reads links and photos with AI, and AI can make mistakes, also with the meal category. Compare a saved recipe with the original before you cook, especially amounts and temperatures, and check ingredients yourself for allergies or intolerances.</p>
+      <p class="cross">Still collecting recipes? <a href="recipe-saver-app.html">Recipe saver app: keep recipes from links, reels and cards</a></p>
+    </div>
+    <div class="card">
+      <h2>Questions</h2>
+      <h3>What is a recipe organizer app?</h3>
+      <p>An app that keeps the recipes you collect from different places in one list you can sort and search; some people call it a recipe keeper app. In ReciPics each recipe is saved with ingredients, amounts and steps, sorted by meal category and found again by name, ingredient or cuisine.</p>
+      <h3>Can I make my own folders or tags?</h3>
+      <p>No. ReciPics sorts recipes into meal categories, and you can move a recipe to another one. There are no custom folders or tags. To pull together recipes across categories, search for an ingredient or a cuisine, for example “lentils” or “Thai”.</p>
+      <h3>Can I bring in the recipes I already saved?</h3>
+      <p>Yes, one at a time. Paste each bookmarked link, share a post or page from another app with the Share button, or pick a screenshot or photo from your library. There is no bulk import from other recipe apps. Some websites don’t allow importing, and private Instagram or TikTok accounts can’t be imported.</p>
+      <h3>Where are my recipes stored?</h3>
+      <p>In ReciPics on your iPhone. There is no account and no sync between devices. To give a recipe to someone, share it as text or PDF.</p>
+      <h3>Is ReciPics only for iPhone?</h3>
+      <p>Yes. ReciPics is an iPhone app for iOS 26 or later. There is no Android or web version.</p>
+    </div>
+    <div class="card">
+      <h2>One cookbook for all your recipes</h2>
+      <p>ReciPics is a recipe app for iPhone: save recipes from links and photos, keep them sorted, plan the week and shop from one list.</p>
+      <p class="note">For new users without a paid plan, the number of link imports per month is limited. Each photo scan uses the app’s AI allowance, which is limited without Premium. The app shows how many you have left.</p>
+      <p class="note">To read a recipe, the link or the photo and the text recognized on your iPhone (for videos also the audio and some frames) are sent to our servers and service providers, including our AI provider OpenAI (USA); see the <a href="privacy-page.html">Privacy</a> page.</p>
+      <p class="note">Recipes from websites, cookbooks and social media are usually protected by copyright. Use ReciPics for your private cookbook only, and don’t share or publish imported recipes you have no right to share. ReciPics is not affiliated with, endorsed by or sponsored by Instagram, Meta or TikTok; the names only describe which links the app can read. ReciPics is an independent app and is not affiliated with any other app called Recipe Keeper.</p>
+      <a class="cta" href="https://recipics-proxy.v-skromny.workers.dev/go/web-organizer-en">Get ReciPics on the App Store</a>
+      <p class="note">For iPhone with iOS 26 or later.</p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="fb"><img src="resources/appIcon.png" alt="ReciPics"><span>ReciPics</span></div>
+    <nav><a href="privacy-page.html">Privacy</a><a href="terms-page.html">Terms</a><a href="contact-page.html">Contact</a><a href="impressum.html">Legal notice</a></nav>
+    <span class="cr">&copy; <span id="year">2026</span> ReciPics. All rights reserved. Not affiliated with or endorsed by Instagram, TikTok or Meta.</span>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<img src="https://recipics-pv.v-skromny.workers.dev/pv?p=recipe-organizer-app" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+</body>
+</html>
