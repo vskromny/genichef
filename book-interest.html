@@ -25,16 +25,18 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:30px;color:#2A1E12;line-height:1.1;}
   .tag{text-align:center;color:#5b4a38;font-weight:600;font-size:17px;margin-top:8px;}
   .btns{display:flex;flex-direction:column;gap:14px;margin-top:28px;}
-  .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 20px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
+  .btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 40px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
   .btn small{display:block;font-size:14px;font-weight:700;margin-top:3px;}
+  .btn::after{content:'\203A';position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:800;opacity:.75;}
   .btn-app{background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
   .btn-app small{color:#3d2a14;}
-  .btn-book{background:#fff;color:#2A1E12;border:2px solid #E8C99A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
-  .btn-book small{color:#6B5847;}
+  .btn-book{background:#fff;color:#2A1E12;border:2px solid #A07E4A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
+  .btn-book small{color:#5b4a38;}
   .btn:focus-visible,.lang a:focus-visible,.card a:focus-visible,.footer a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .lang{text-align:center;margin-top:18px;font-weight:700;color:#766450;}
   .lang a{display:inline-block;padding:11px 8px;min-height:44px;}
   .kicker{display:block;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;margin-top:22px;}
+  h1,.card h2{text-wrap:balance;}
   h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(28px,7.4vw,38px);line-height:1.12;text-align:center;margin-top:2px;}
   .lead{font-size:18px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:24px 20px;box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:22px;}
@@ -54,7 +56,8 @@
   .msg.err{color:#A32D00;}
   .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:22px 20px 30px;max-width:520px;margin:30px auto 0;text-align:center;}
   .footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;font-weight:700;color:#6B5847;font-size:15px;}
-  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;}
+  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;min-width:44px;}
+  .card .fine a,.card li a{padding:12px 0;}
   .footer .cr{display:block;color:#766450;font-size:14px;font-weight:600;margin-top:6px;}
 </style>
 </head>
@@ -63,13 +66,14 @@
     <a class="brand" href="links.html"><img src="resources/appIcon.png" alt="" width="84" height="84"><span>ReciPics</span></a>
     <span class="kicker">Recipe book</span>
     <h1>The ReciPics recipe book doesn’t exist yet</h1>
-    <p class="lead">We’re thinking about a short recipe book as a PDF, at a planned price of USD 7. Before we make it, we want to know if anyone would want it. Your tap has already been counted, thank you.</p>
+    <p class="lead">We’re thinking about a short recipe book as a PDF, at a planned price of USD 7. Before we make it, we want to know if anyone would want it. Sorry that there is nothing to buy yet. Your tap is counted, thank you.</p>
     <div class="card">
       <h2>Want to hear if we make it?</h2>
       <form id="f" novalidate>
         <label for="email">Your e-mail address</label>
         <input id="email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="254" required>
         <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <p class="fine">By tapping the button you ask us to store your address and write to you once about this book. You can withdraw this at any time. Please enter only your own address.</p>
         <button id="b" type="submit">Tell me if it happens</button>
         <p id="m" class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -79,8 +83,8 @@
     <div class="card">
       <h2>To be clear</h2>
       <ul>
-        <li>There is no book yet. Nothing is for sale, there is no pre-order and no payment.</li>
-        <li>We count interest until 12.01.2027.</li>
+        <li>There is no book yet. Nothing is for sale, nothing can be ordered and nobody will ask you to pay.</li>
+        <li>We count interest until 12.01.2027; after that, the form closes.</li>
         <li>If we make the book, we write to you once to tell you. No newsletter, no other mail.</li>
         <li>If we don’t make it, we delete your address. In any case, every address is deleted by 31.03.2027 at the latest.</li>
         <li>To have your address removed earlier, write to <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</li>
@@ -88,14 +92,15 @@
     </div>
     <div class="card">
       <h2>What it could be</h2>
-      <p>Everyday recipes in one PDF, written with AI assistance and checked by us. The content isn’t final.</p>
+      <p>Everyday recipes in one PDF, which we would write with AI assistance. The content isn’t final.</p>
     </div>
     <p class="lang"><a href="links.html">&#8592; Back</a> · <a href="book-interest-de.html" hreflang="de">Deutsch</a></p>
   </main>
   <script>
   (function(){
     var f=document.getElementById('f'),e=document.getElementById('email'),b=document.getElementById('b'),m=document.getElementById('m');
-    var T={ok:'Thanks, you’re on the list. We’ll write once, only about the book.',err:'That didn’t work. Please check the address and try again later.',sending:'Sending…',btn:'Tell me if it happens'};
+    var T={ok:'Thanks, you’re on the list. We’ll write once, only about the book.',err:'That didn’t work. Please check the address and try again later.',sending:'Sending…',btn:'Tell me if it happens',closed:'Counting ended on 12.01.2027. The form is closed.'};
+    if(Date.now()>=Date.UTC(2027,0,13)){e.disabled=true;b.style.display='none';m.className='msg';m.textContent=T.closed;}
     f.addEventListener('submit',function(ev){
       ev.preventDefault();
       var v=e.value.trim();

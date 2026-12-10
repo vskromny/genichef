@@ -25,16 +25,18 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:30px;color:#2A1E12;line-height:1.1;}
   .tag{text-align:center;color:#5b4a38;font-weight:600;font-size:17px;margin-top:8px;}
   .btns{display:flex;flex-direction:column;gap:14px;margin-top:28px;}
-  .btn{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 20px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
+  .btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 40px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
   .btn small{display:block;font-size:14px;font-weight:700;margin-top:3px;}
+  .btn::after{content:'\203A';position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:800;opacity:.75;}
   .btn-app{background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
   .btn-app small{color:#3d2a14;}
-  .btn-book{background:#fff;color:#2A1E12;border:2px solid #E8C99A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
-  .btn-book small{color:#6B5847;}
+  .btn-book{background:#fff;color:#2A1E12;border:2px solid #A07E4A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
+  .btn-book small{color:#5b4a38;}
   .btn:focus-visible,.lang a:focus-visible,.card a:focus-visible,.footer a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .lang{text-align:center;margin-top:18px;font-weight:700;color:#766450;}
   .lang a{display:inline-block;padding:11px 8px;min-height:44px;}
   .kicker{display:block;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;margin-top:22px;}
+  h1,.card h2{text-wrap:balance;}
   h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(28px,7.4vw,38px);line-height:1.12;text-align:center;margin-top:2px;}
   .lead{font-size:18px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:24px 20px;box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:22px;}
@@ -54,7 +56,8 @@
   .msg.err{color:#A32D00;}
   .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:22px 20px 30px;max-width:520px;margin:30px auto 0;text-align:center;}
   .footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;font-weight:700;color:#6B5847;font-size:15px;}
-  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;}
+  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;min-width:44px;}
+  .card .fine a,.card li a{padding:12px 0;}
   .footer .cr{display:block;color:#766450;font-size:14px;font-weight:600;margin-top:6px;}
 </style>
 </head>
@@ -64,7 +67,7 @@
     <p class="tag">Save recipes from links, photos and videos in one cookbook on your iPhone.</p>
     <div class="btns">
       <a class="btn btn-app" href="https://recipics-proxy.v-skromny.workers.dev/go/bio-app-en">Get ReciPics on the App Store<small>iPhone app, iOS 26 or later</small></a>
-      <a class="btn btn-book" href="https://recipics-proxy.v-skromny.workers.dev/go/bio-book-en">Recipe book, USD 7<small>Planned, not on sale yet</small></a>
+      <a class="btn btn-book" href="https://recipics-proxy.v-skromny.workers.dev/go/bio-book-en">Planned recipe book (PDF), USD 7<small>Not on sale yet</small></a>
     </div>
     <p class="lang"><a href="links-de.html" hreflang="de">Deutsch</a></p>
   </main>
