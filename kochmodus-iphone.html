@@ -35,7 +35,7 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
   .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
   .nav-links a{text-decoration:none;color:inherit;}
-  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .nav-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
   .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
   .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
   .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
@@ -61,7 +61,7 @@
   .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
   .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
-  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
   .card a:focus-visible,.cta:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px;}
@@ -74,7 +74,8 @@
   .swaps tbody th{font-weight:800;color:#2A1E12;width:38%;}
   .swaps td{font-weight:600;}
   @media (max-width:640px){.shots{grid-template-columns:1fr 1fr;}.shots figure:nth-child(3){display:none;}.swaps tbody th{width:42%;}}
-  </style>
+    @media (max-width:360px){.nav-cta{padding:10px 14px;font-size:14px;gap:6px;}}
+</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "de", "description": "iPhone-Display beim Kochen anlassen: automatische Sperre auf „Nie“ stellen, oder ReciPics nutzen. Dort bleibt das Display nur an, solange ein Rezept offen ist, und die Schritte werden vorgelesen.", "url": "https://recipics.app/kochmodus-iphone.html", "installUrl": "https://apps.apple.com/app/id6740248018?pt=10114007&ct=web-cookmode-de&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/index-de.html"}, {"@type": "ListItem", "position": 2, "name": "Kochmodus auf dem iPhone", "item": "https://recipics.app/kochmodus-iphone.html"}]}, {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Hat das iPhone einen eingebauten Kochmodus?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht als eigene Einstellung. Das iPhone hat die automatische Sperre, und die gilt für alle Apps. Manche Apps halten das Display beim Kochen selbst an; ReciPics tut das, solange ein Rezept offen ist."}}, {"@type": "Question", "name": "Liest die App einen Schritt nach dem anderen vor?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. „Vorlesen“ liest alle Schritte hintereinander vor. Nochmal tippen stoppt das Vorlesen. Sprachbefehle wie „nächster Schritt“ gibt es nicht."}}, {"@type": "Question", "name": "Welche Stimme liest vor?", "acceptedAnswer": {"@type": "Answer", "text": "Die eingebaute Sprachausgabe des iPhones in deiner Gerätesprache. Das Vorlesen passiert auf deinem iPhone; dafür wird das Rezept nirgends hingeschickt."}}, {"@type": "Question", "name": "Funktioniert das mit Rezepten von überall?", "acceptedAnswer": {"@type": "Answer", "text": "Mit jedem Rezept in deinem ReciPics-Kochbuch: Rezepte aus Links, aus Fotos von Karten oder Kochbuchseiten und Rezepte, die die App vorschlägt. Manche Websites lassen den Import nicht zu."}}, {"@type": "Question", "name": "Gibt es ReciPics nur fürs iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. ReciPics ist eine iPhone-App ab iOS 26. Eine Android- oder Web-Version gibt es nicht."}}]}]}</script>
 </head>
 <body>

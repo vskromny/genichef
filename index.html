@@ -53,9 +53,10 @@
   }
 /* 860 not 760: on tablets the DE section links wrap and touch the logo (row 1472) */
 @media (max-width:860px){.navlink{display:none!important;}}
-@media (max-width:640px){.nav-cta{display:none!important;}}
+@media (max-width:640px){.nav-cta{white-space:nowrap;display:none!important;}}
 /* 320px: with 24px card padding the 1fr panel columns grow past #rp and get clipped (row 1868) */
 @media (max-width:360px){[data-panel]>div{padding:16px 10px!important;}}
+  @media (max-width:360px){.nav-cta{padding:10px 14px;font-size:14px;gap:6px;}}
 </style>
 </head>
 <body>

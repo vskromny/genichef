@@ -34,7 +34,7 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
   .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
   .nav-links a{text-decoration:none;color:inherit;}
-  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .nav-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
   .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
   .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
   .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
@@ -60,7 +60,7 @@
   .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
   .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
-  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
   .sub{font-family:'Shantell Sans',cursive;font-weight:700;font-size:clamp(20px,3vw,24px);color:#3B5A00;line-height:1.25;margin-top:10px;}
   .wrap .lead{margin-top:10px;}
@@ -75,7 +75,8 @@
   .cross{background:#FFF3DE;border:1.5px solid #F4E6CE;border-radius:14px;padding:12px 16px;}
   @media (max-width:640px){.wrap{padding-top:112px;}.ctas{gap:10px;}.cta2{width:100%;}.shots{grid-template-columns:1fr 1fr;}.shots figure:last-child{display:none;}}
   .shots{align-items:center;}
-  </style>
+    @media (max-width:360px){.nav-cta{padding:10px 14px;font-size:14px;gap:6px;}}
+</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "de", "description": "Omas Karten, Familienlieblinge und deine Änderungen, auf dem iPhone. Omas Karte, das Curry, an dem du seit Jahren feilst, der Kuchen, nach dem an jedem Geburtstag alle fragen: Sie gehören in ein Rezeptbuch auf deinem iPhone. Pass jedes Rezept so an, wie du es kochst, und gib es als PDF weiter.", "url": "https://recipics.app/rezeptbuch-app.html", "installUrl": "https://apps.apple.com/app/apple-store/id6740248018?pt=10114007&ct=book-de&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "Dein Rezeptbuch in einer App", "item": "https://recipics.app/rezeptbuch-app.html"}]}, {"@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Kann ich mit ReciPics ein Familienrezeptbuch anlegen?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, auf deinem iPhone. Fotografier die handgeschriebenen Karten der Familie, gleich die Mengen mit der jeweiligen Karte ab und teile Rezepte als PDF oder Text mit Verwandten."}}, {"@type": "Question", "name": "Liest ReciPics handgeschriebene Familienrezepte?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, vom Foto. ReciPics macht aus der Karte ein Rezept, das du bearbeiten kannst. Handschrift ist schwerer zu lesen als Druckschrift, gleich die Mengen also mit der Karte ab, denn KI kann sich verlesen."}}, {"@type": "Question", "name": "Kann ich ein Rezept nachträglich ändern?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Bearbeite Zutaten, Mengen und Schritte, zum Beispiel wenn dein Ofen zehn Minuten länger braucht."}}]}]}</script>
 </head>
 <body>

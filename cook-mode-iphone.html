@@ -35,7 +35,7 @@
   .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:24px;color:#2A1E12;}
   .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:700;font-size:16px;color:#5b4a38;}
   .nav-links a{text-decoration:none;color:inherit;}
-  .nav-cta{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
+  .nav-cta{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#FF8C1A,#FF7A00);color:#2A1E12 !important;padding:11px 22px;border-radius:999px;font-weight:800;box-shadow:0 10px 22px -8px rgba(214,103,0,.7);text-decoration:none;}
   .wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:138px clamp(20px,5vw,24px) 40px;}
   .kicker{font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;}
   .wrap h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(36px,6vw,52px);line-height:1.08;margin-top:2px;}
@@ -61,7 +61,7 @@
   .lead{font-size:19px;color:#4a3a2a;font-weight:600;margin-top:14px;}
   .note{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
   .cta{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12 !important;padding:16px 30px;border-radius:16px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
-  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
+  @media (max-width:640px){.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}.cta{display:flex;justify-content:center;width:100%;text-align:center;}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
   .card a:focus-visible,.cta:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
   .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px;}
@@ -74,7 +74,8 @@
   .swaps tbody th{font-weight:800;color:#2A1E12;width:38%;}
   .swaps td{font-weight:600;}
   @media (max-width:640px){.shots{grid-template-columns:1fr 1fr;}.shots figure:nth-child(3){display:none;}.swaps tbody th{width:42%;}}
-  </style>
+    @media (max-width:360px){.nav-cta{padding:10px 14px;font-size:14px;gap:6px;}}
+</style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "ReciPics", "operatingSystem": "iOS", "applicationCategory": "LifestyleApplication", "inLanguage": "en", "description": "Keep your iPhone screen on while cooking: set Auto-Lock to Never, or use ReciPics, which keeps the screen on only while a recipe is open and reads the steps aloud.", "url": "https://recipics.app/cook-mode-iphone.html", "installUrl": "https://apps.apple.com/app/id6740248018?pt=10114007&ct=web-cookmode-en&mt=8", "image": "https://recipics.app/resources/appIcon.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ReciPics", "item": "https://recipics.app/"}, {"@type": "ListItem", "position": 2, "name": "Cook mode on iPhone", "item": "https://recipics.app/cook-mode-iphone.html"}]}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does iPhone have a built-in cook mode?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a separate setting. iPhone has Auto-Lock, which applies to all apps. Some apps keep the screen on by themselves while you cook; ReciPics does this while a recipe is open."}}, {"@type": "Question", "name": "Does it read one step at a time?", "acceptedAnswer": {"@type": "Answer", "text": "No. Read reads all steps one after another. Tap Read again to stop. There are no voice commands such as “next step”."}}, {"@type": "Question", "name": "Which voice does it use?", "acceptedAnswer": {"@type": "Answer", "text": "The iPhone's built-in speech voice for your device language. Reading aloud happens on your iPhone; the recipe is not sent anywhere for it."}}, {"@type": "Question", "name": "Can I use it with recipes from anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "With any recipe in your ReciPics cookbook: recipes saved from links, from photos of cards or cookbook pages, and recipes the app suggests. Some websites don't allow importing."}}, {"@type": "Question", "name": "Is ReciPics only for iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ReciPics is an iPhone app for iOS 26 or later. There is no Android or web version."}}]}]}</script>
 </head>
 <body>
