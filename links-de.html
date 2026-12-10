@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>ReciPics: App und Rezeptbuch</title>
+  <meta name="description" content="ReciPics für iPhone im App Store und ein Rezeptbuch, das wir planen.">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://recipics.app/links-de.html">
+  <link rel="alternate" hreflang="en" href="https://recipics.app/links.html">
+  <link rel="alternate" hreflang="de" href="https://recipics.app/links-de.html">
+  <link rel="icon" href="resources/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="resources/favicon.png">
+  <link href="fonts/fonts.css" rel="stylesheet">
+  <style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Nunito',system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:#FFF8EC;color:#2A1E12;line-height:1.6;min-height:100vh;}
+  body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(rgba(180,130,60,.13) 1.4px,transparent 1.4px);background-size:28px 28px;opacity:.55;pointer-events:none;z-index:0;}
+  body::after{content:'';position:absolute;top:0;left:0;right:0;height:520px;background:radial-gradient(820px 420px at 85% -10%,rgba(255,176,46,.30),transparent 60%),radial-gradient(680px 420px at -8% 20%,rgba(124,150,40,.14),transparent 55%);pointer-events:none;z-index:0;}
+  a{color:inherit;}
+  .wrap{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:40px 20px 24px;}
+  .brand{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;text-align:center;}
+  .brand img{width:84px;height:84px;border-radius:22px;box-shadow:0 12px 26px -8px rgba(214,103,0,.55);}
+  .brand span{font-family:'Shantell Sans',cursive;font-weight:800;font-size:30px;color:#2A1E12;line-height:1.1;}
+  .tag{text-align:center;color:#5b4a38;font-weight:600;font-size:17px;margin-top:8px;}
+  .btns{display:flex;flex-direction:column;gap:14px;margin-top:28px;}
+  .btn{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;padding:14px 40px;border-radius:18px;text-decoration:none;text-align:center;font-weight:800;font-size:19px;line-height:1.25;}
+  .btn small{display:block;font-size:14px;font-weight:700;margin-top:3px;}
+  .btn::after{content:'\203A';position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:800;opacity:.75;}
+  .btn-app{background:linear-gradient(135deg,#FF9A2E,#FF7A00);color:#2A1E12;box-shadow:0 16px 32px -12px rgba(214,103,0,.8);}
+  .btn-app small{color:#3d2a14;}
+  .btn-book{background:#fff;color:#2A1E12;border:2px solid #A07E4A;box-shadow:0 12px 26px -18px rgba(80,50,10,.45);}
+  .btn-book small{color:#5b4a38;}
+  .btn:focus-visible,.lang a:focus-visible,.card a:focus-visible,.footer a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3B5A00;outline-offset:2px;}
+  .lang{text-align:center;margin-top:18px;font-weight:700;color:#766450;}
+  .lang a{display:inline-block;padding:11px 8px;min-height:44px;}
+  .kicker{display:block;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:26px;color:#3B5A00;margin-top:22px;}
+  h1,.card h2{text-wrap:balance;}
+  h1{font-family:'Shantell Sans',cursive;font-weight:800;font-size:clamp(28px,7.4vw,38px);line-height:1.12;text-align:center;margin-top:2px;}
+  .lead{font-size:18px;color:#4a3a2a;font-weight:600;margin-top:14px;}
+  .card{background:#fff;border:1.5px solid #F4E6CE;border-radius:24px;padding:24px 20px;box-shadow:0 18px 40px -24px rgba(80,50,10,.4);margin-top:22px;}
+  .card h2{font-family:'Shantell Sans',cursive;font-weight:700;font-size:21px;color:#2A1E12;margin-bottom:6px;}
+  .card p{color:#5b4a38;margin:8px 0;font-weight:500;}
+  .card ul{margin:8px 0 4px 20px;color:#5b4a38;font-weight:500;}
+  .card li{margin:6px 0;}
+  .card a{color:#B04A00;font-weight:700;text-decoration:none;}
+  label{display:block;font-weight:800;margin-top:6px;}
+  input[type=email]{display:block;width:100%;min-height:52px;margin-top:8px;padding:12px 14px;border:2px solid #E8C99A;border-radius:14px;font:inherit;font-size:17px;color:#2A1E12;background:#FFFDF8;}
+  button{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;margin-top:12px;border:0;border-radius:16px;font:inherit;font-weight:800;font-size:18px;color:#2A1E12;background:linear-gradient(135deg,#FF9A2E,#FF7A00);box-shadow:0 16px 32px -12px rgba(214,103,0,.8);cursor:pointer;}
+  button[disabled]{opacity:.6;cursor:default;}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
+  .fine{font-size:14px;color:#766450;font-weight:600;margin-top:10px;}
+  .msg{font-weight:700;margin-top:12px;}
+  .msg.ok{color:#3B5A00;}
+  .msg.err{color:#A32D00;}
+  .footer{position:relative;z-index:1;border-top:1.5px dashed #E8D4B2;padding:22px 20px 30px;max-width:520px;margin:30px auto 0;text-align:center;}
+  .footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px;font-weight:700;color:#6B5847;font-size:15px;}
+  .footer nav a{text-decoration:none;color:inherit;display:inline-block;padding:11px 0;min-width:44px;}
+  .card .fine a,.card li a{padding:12px 0;}
+  .footer .cr{display:block;color:#766450;font-size:14px;font-weight:600;margin-top:6px;}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="brand" href="index-de.html"><img src="resources/appIcon.png" alt="" width="84" height="84"><span>ReciPics</span></a>
+    <p class="tag">Rezepte aus Links, Fotos und Videos in einem Kochbuch auf deinem iPhone speichern.</p>
+    <div class="btns">
+      <a class="btn btn-app" href="https://recipics-proxy.v-skromny.workers.dev/go/bio-app-de">ReciPics im App&nbsp;Store&nbsp;laden<small>iPhone-App, ab iOS 26</small></a>
+      <a class="btn btn-book" href="https://recipics-proxy.v-skromny.workers.dev/go/bio-book-de">Geplantes Rezeptbuch (PDF), USD 7<small>Noch nicht erhältlich</small></a>
+    </div>
+    <p class="lang"><a href="links.html" hreflang="en">English</a></p>
+  </main>
+  <footer class="footer">
+    <nav><a href="privacy-page-de.html">Datenschutz</a><a href="terms-page-de.html">AGB</a><a href="contact-page-de.html">Kontakt</a><a href="impressum-de.html">Impressum</a></nav>
+    <span class="cr">&copy; 2026 ReciPics</span>
+  </footer>
+<img src="https://recipics-pv.v-skromny.workers.dev/pv?p=links-de" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+</body>
+</html>

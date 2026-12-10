@@ -80,7 +80,7 @@
   <div class="wrap">
     <span class="kicker">your data, your kitchen</span>
     <h1>Privacy Policy</h1>
-    <p class="eff">Applies to ReciPics app version 3.7.19 and later (section 10 explains earlier versions). Effective with the release of version 3.7.19. Section 12 applies from 16.11.2026. Last updated: 07.12.2026.</p>
+    <p class="eff">Applies to ReciPics app version 3.7.19 and later (section 10 explains earlier versions). Effective with the release of version 3.7.19. Section 12 applies from 16.11.2026. Section 13 applies from 11.12.2026. Last updated: 11.12.2026.</p>
     <p class="eff"><a href="privacy-page-de.html" hreflang="de">Deutsch</a></p>
     <div class="card">
       <p>ReciPics is committed to protecting your privacy. This Privacy Policy explains what data the app and our services process, why, and what rights you have. Sections 1 to 10 apply to users of the ReciPics app. Section 11 applies to creators and business contacts. Section 12 applies to the free website tool on recipics.app.</p>
@@ -120,7 +120,7 @@
       <ul>
       <li><strong>OpenAI (USA), our processor under a data processing agreement:</strong> receives images, audio, text and, with your consent, health-related profile information, in order to generate recipes and to transcribe voice input. Data is processed to provide the feature; our providers may keep data for a limited time under their own terms.</li>
       <li><strong>Vercel (USA):</strong> hosts our backend for the website tool (section 12). It also handles the videos of Instagram and TikTok links you import: our main backend on Cloudflare passes the link on to Vercel. Vercel is also our fallback backend: only if we switch the app away from Cloudflare does it forward app requests to OpenAI and handle recipe import. In that case it processes the content of requests and your IP address in order to provide the feature, and our backend there logs, for each image request, a pseudonymised identifier of your IP address (a hash formed with a secret key; this is still personal data, but the address itself is not stored in this log line), the app&rsquo;s user agent, the route, model, image size and the result of the request. These logs are kept only for a short time. Legal basis: our legitimate interest in preventing misuse (Art. 6(1)(f) GDPR); under Swiss law, our overriding private interest in the same purpose. Our providers may keep technical data for a limited time under their own terms.</li>
-      <li><strong>Cloudflare (USA):</strong> hosts the part of our backend that forwards app requests to OpenAI (including the images, voice input and text you send), handles recipe import (the link you enter) and, on our website, the App Store button redirect (section 2a). It technically processes the request and your IP address in order to deliver it and may keep technical data for a limited time under its own terms; our code there keeps no log.</li>
+      <li><strong>Cloudflare (USA):</strong> hosts the part of our backend that forwards app requests to OpenAI (including the images, voice input and text you send), handles recipe import (the link you enter) and, on our website, the App Store button redirect (section 2a) and the recipe book interest list (section 13). It technically processes the request and your IP address in order to deliver it and may keep technical data for a limited time under its own terms; our code there keeps no log.</li>
       <li><strong>GitHub (USA):</strong> hosts our website recipics.app and the settings file the app requests at start. It processes your IP address in order to deliver it and may keep technical data for a limited time under its own terms.</li>
       <li><strong>Recipe import:</strong> the link you import is processed by our backend, which fetches the page. For some sources our backend may use Apify Technologies s.r.o. (Czech Republic) to retrieve the public post behind the link, and an AI model provider.</li>
       <li><strong>PostHog (EU hosting region):</strong> product analytics, if analytics is on. It receives the events and device data described in section 2.</li>
@@ -136,6 +136,7 @@
       <li>Images, audio, text and profile information are processed to provide the feature. Our providers may keep data for a limited time under their own terms.</li>
       <li>Analytics data is kept only as long as needed for the purposes described in this policy.</li>
       <li>Support emails are kept only as long as needed to answer you and to document the correspondence.</li>
+      <li>E-mail addresses on the recipe book interest list are deleted by 31.03.2027 at the latest (section 13).</li>
       </ul>
       <h2>7. Security</h2>
       <p>App communication with our backend is encrypted in transit (HTTPS). No security measure is absolute.</p>
@@ -178,7 +179,19 @@
       <p><strong>Cookies:</strong> the tool page sets no cookies and does not track you. The App Store button leaves our site; Apple's own terms apply.</p>
       <p><strong>Recipients and transfers:</strong> Vercel (USA), see sections 4 and 5; PostHog, see section 4.</p>
       <p><strong>Your rights:</strong> because we do not keep the link, the recipe or your IP address for this tool, there is normally nothing to access or delete. For questions, or if you are a website owner or author and want a site excluded from the tool, write to <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
-      <h2>13. Contact</h2>
+      <h2 id="book-interest">13. Recipe book interest list (recipics.app)</h2>
+      <p>We are considering a ReciPics recipe book. It does not exist yet and nothing is sold. On the page <a href="book-interest.html">recipics.app/book-interest.html</a> you can leave your e-mail address if you want to hear whether we make it.</p>
+      <ul>
+      <li><strong>Controller:</strong> Vladimir Skromny, operating ReciPics, Switzerland (section 1), <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</li>
+      <li><strong>Data we store:</strong> your e-mail address, the date and time you entered it, and the page language (English or German). We do not store your IP address, browser details or any other identifier with it, and the form sets no cookies.</li>
+      <li><strong>Purpose:</strong> to count how many people want the book, and, if we make it, to write to you once to tell you. We send no newsletter, no advertising and no other e-mails, and we do not pass your address to anyone else. Providing your address is voluntary.</li>
+      <li><strong>Legal basis:</strong> your consent, given by submitting the form (Art. 6(1)(a) GDPR; under Swiss law, your consent). You can withdraw it at any time; this does not affect processing before the withdrawal.</li>
+      <li><strong>Storage and recipients:</strong> the address is stored in a database of Cloudflare, Inc. (USA), which runs our backend at recipics-proxy.v-skromny.workers.dev (sections 4 and 5). When you submit the form, Cloudflare technically processes your IP address to deliver the request; our code uses it only briefly in memory to limit the number of sign-ups per connection and does not store it.</li>
+      <li><strong>Retention:</strong> we count interest until 12.01.2027; after that, the form accepts no new addresses. If we do not make the book, we delete your address. If we make it, we write to you once and then delete your address. In any case, every address is deleted automatically on 31.03.2027 at the latest.</li>
+      <li><strong>Your rights:</strong> to have your address deleted earlier, to withdraw your consent, or to ask what we store, write to <a href="mailto:hello@recipics.app">hello@recipics.app</a> from that address. Your other rights are described in section 8.</li>
+      </ul>
+      <p>Visits to this page and taps on the buttons of our link page (recipics.app/links.html) are counted as described in section 2a, without personal data.</p>
+      <h2>14. Contact</h2>
       <p>For privacy-related inquiries, contact us at <a href="mailto:hello@recipics.app">hello@recipics.app</a>.</p>
     </div>
     <a class="back" href="index.html">&#8592; Back to Home</a>
