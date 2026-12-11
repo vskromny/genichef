@@ -75,6 +75,13 @@
     <nav><a href="privacy-page-de.html">Datenschutz</a><a href="terms-page-de.html">AGB</a><a href="contact-page-de.html">Kontakt</a><a href="impressum-de.html">Impressum</a></nav>
     <span class="cr">&copy; 2026 ReciPics</span>
   </footer>
-<img src="https://recipics-pv.v-skromny.workers.dev/pv?p=links-de" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px">
+<script>
+// Row 1976 (CEO dec 872): the pv beacon carries which bio link was used: ?src=ig|yt|tt; the bare typed path
+// recipics.app/links-de (TikTok bios are not clickable) counts as tt. Only these fixed codes are sent.
+(function(){var q=/[?&]src=([^&#]*)/i.exec(location.search),s=q?q[1].toLowerCase():(/\.html$/i.test(location.pathname)?"":"tt");
+if(q&&!/^(ig|yt|tt)$/.test(s))s="other";var i=new Image(1,1);i.alt="";i.referrerPolicy="no-referrer";i.style.cssText="position:absolute;left:-9999px";
+i.src="https://recipics-pv.v-skromny.workers.dev/pv?p=links-de"+(s?"&s="+s:"");document.body.appendChild(i);})();
+</script>
+<noscript><img src="https://recipics-pv.v-skromny.workers.dev/pv?p=links-de" width="1" height="1" alt="" referrerpolicy="no-referrer" style="position:absolute;left:-9999px"></noscript>
 </body>
 </html>

@@ -6,6 +6,10 @@
 <script>
 // Row 1228: a mistyped creator link (/go/<code>) still lands on the App Store page; other paths show this page.
 if (/^\/go\//.test(location.pathname)) location.replace("https://apps.apple.com/app/id6740248018");
+// Row 1976 (CEO dec 872): bio short paths /links[/ig|yt|tt] and /links-de[/...], any case, trailing slash ok -> the
+// link page with ?src=<code>; bare path = tt (typed from a TikTok bio); unknown code = page without a tag.
+var lk = /^\/links(-de)?(?:\/([^\/]{0,32}))?\/?$/i.exec(location.pathname);
+if (lk) { var ls = (lk[2] || "tt").toLowerCase(); location.replace("/links" + (lk[1] ? "-de" : "") + ".html" + (/^(ig|yt|tt)$/.test(ls) ? "?src=" + ls : "")); }
 </script>
 </head><body style="font-family:-apple-system,sans-serif;padding:24px">
 <h1>Page not found</h1>
