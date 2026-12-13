@@ -30,6 +30,7 @@
 - [Make a printable recipe card from your recipes – ReciPics](https://recipics.app/printable-recipe-card.html): Make a printable recipe card on iPhone: save the recipe in ReciPics from a link, photo or screenshot, then share it as a PDF or print it. One recipe per PDF. For iPhone.
 - [Cook mode on iPhone: keep the screen on](https://recipics.app/cook-mode-iphone.html): Keep your iPhone screen on while cooking: set Auto-Lock to Never, or use ReciPics, which keeps the screen on only while a recipe is open and reads the steps aloud.
 - [Recipe organizer app for iPhone: sort and find every recipe](https://recipics.app/recipe-organizer-app.html): Recipes in bookmarks, screenshots, reels and on cards? Keep them in one iPhone cookbook, sorted by meal category and searchable by name, ingredient or cuisine. No custom folders or tags.
+- [Recipe importer app: links, videos, screenshots, photos](https://recipics.app/recipe-importer-app.html): Import recipes on iPhone from a website, Instagram or TikTok link, a screenshot or a photo. ReciPics reads ingredients, amounts and steps into one cookbook. One recipe at a time; no bulk import from other apps.
 - [Ingredient substitutes: common swaps](https://recipics.app/ingredient-substitutes.html): Common ingredient substitutes for buttermilk, sour cream, baking powder, cream, eggs in baking and more. In ReciPics, many recipes also show alternatives for their own ingredients. For iPhone.
 
 ## Anleitungen (Deutsch)
@@ -52,6 +53,7 @@
 - [Paprika-Alternative fürs iPhone: ReciPics vs. Paprika (2026) – ReciPics](https://recipics.app/paprika-alternative-deutsch.html): ReciPics vs. Paprika 4: Geräte, Preise, Import, Kochmodus. ReciPics läuft auf dem iPhone ab iOS 26, Paprika auch auf iPad, Mac, Android und Windows.
 - [Kochmodus iPhone: Display beim Kochen anlassen](https://recipics.app/kochmodus-iphone.html): iPhone-Display beim Kochen anlassen: automatische Sperre auf „Nie“ stellen, oder ReciPics nutzen. Dort bleibt das Display nur an, solange ein Rezept offen ist, und die Schritte werden vorgelesen.
 - [Rezeptverwaltung App fürs iPhone: Rezeptsammlung ordnen](https://recipics.app/rezepte-verwalten-app.html): Rezepte in Lesezeichen, Screenshots, Reels und auf Karteikarten? In einem iPhone-Kochbuch nach Mahlzeit sortiert und nach Name, Zutat oder Küche durchsuchbar. Keine eigenen Ordner oder Tags.
+- [Rezepte importieren per App: Link, Video, Screenshot, Foto](https://recipics.app/rezepte-importieren-app.html): Rezepte aufs iPhone importieren: per Link von Website, Instagram oder TikTok, per Screenshot oder Foto. ReciPics liest Zutaten, Mengen und Schritte ins Kochbuch. Einzeln, kein Sammelimport aus anderen Apps.
 - [Zutaten ersetzen: gängiger Ersatz](https://recipics.app/zutaten-ersetzen.html): Gängiger Ersatz für Buttermilch, Schmand, Backpulver, Sahne, Ei beim Backen, Hefe und mehr. In ReciPics zeigen viele Rezepte ausserdem Alternativen für ihre eigenen Zutaten. Für iPhone.
 
 ## Optional
