@@ -53,7 +53,7 @@
   /* 2013: manual, not auto: auto split words that fit (Wo-che, konfigu-rieren, Des-serts); words that can be too wide carry &shy; */
   h3,h4{-webkit-hyphens:manual;hyphens:manual;overflow-wrap:anywhere;}
   /* 2013: 2-col meal-type cards: 24px side padding left ~80px for the word at 320px */
-  @media (max-width:400px){div:has(> h4){padding:20px 8px!important;}}
+  @media (max-width:400px){[data-panel]>div{padding:20px 8px!important;}}
   /* desktop: &shy; is for narrow screens only; !important beats inline hyphens:manual. .shy-ok = word wider than its card even at 1440; 1024 not 641: feature cards are too narrow on tablets */
   @media (min-width:1024px){h1,h2,h3:not(.shy-ok),h4{-webkit-hyphens:none!important;hyphens:none!important;}}
   @media (min-width:1024px){.nw-lg{white-space:nowrap}}
@@ -220,8 +220,8 @@
         <div data-panel="fitness" style="display:none;grid-template-columns:repeat(4,1fr);gap:18px;">
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#128170;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Protein&shy;reich</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127939;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Low Carb</h4></div>
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129388;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Kalorienarm</h4></div>
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#10084;&#65039;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Herzgesund</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129388;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Kalorien&shy;arm</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#10084;&#65039;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Herz&shy;gesund</h4></div>
         </div>
       </div>
     </div>
