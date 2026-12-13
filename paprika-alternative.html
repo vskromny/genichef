@@ -75,7 +75,8 @@
   .card dt{font-weight:800;color:#2A1E12;margin-top:14px;}
   .card dd{color:#5b4a38;font-weight:500;margin:4px 0 0;}
   @media (max-width:640px){.shots{grid-template-columns:1fr 1fr;}.shots figure:last-child{display:none;}.nav-links a:not(.nav-cta){display:none;}.footer{justify-content:center;text-align:center;}.footer nav{justify-content:center;}}
-  @media (max-width:640px){
+  /* 2012: stacked table up to 666px; desktop table (min-width 560px) first fits its box at 667px (measured) */
+  @media (max-width:666px){
     .tbl{overflow-x:visible;border:0;}
     .card table{min-width:0;font-size:16px;}
     .card thead{display:none;}
@@ -86,8 +87,8 @@
     .card tbody td:nth-of-type(1)::before{content:"ReciPics";}
     .card tbody td:nth-of-type(2)::before{content:"Paprika";}
   }
-  /* 2011: narrow phones - tighter cells; stacked rows so each value gets the full width */
-  @media (max-width:640px){.card tbody th{padding:10px 4px 2px;}.card tbody td{padding:6px 4px 10px;overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual;}.card tbody tr{column-gap:10px;}}
+  /* 2011: narrow phones - tighter cells; stacked rows so each value gets the full width (2012: up to 666px) */
+  @media (max-width:666px){.card tbody th{padding:10px 4px 2px;}.card tbody td{padding:6px 4px 10px;overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual;}.card tbody tr{column-gap:10px;}}
   @media (max-width:413px){.card tbody tr{grid-template-columns:minmax(0,1fr);}.card tbody td{padding:4px 4px 8px;}.card tbody td:last-child{padding-bottom:12px;}}
   @media (max-width:360px){.nav-cta{padding:11px 14px;min-height:44px;font-size:14px;gap:6px;}.brand{gap:8px;}.brand img{width:36px;height:36px;}}
 </style>
