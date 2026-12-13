@@ -58,6 +58,8 @@
   @media (min-width:1024px){h1,h2,h3:not(.shy-ok),h4{-webkit-hyphens:none!important;hyphens:none!important;}}
   @media (min-width:1024px){.nw-lg{white-space:nowrap}}
   @media (max-width:360px){.nav-cta{padding:11px 14px;min-height:44px;font-size:14px;gap:6px;}.brand{gap:8px;}.brand img{width:36px;height:36px;}}
+  /* 2016: below 320px (Fold cover screens): smaller h1/h2 and nav so nothing overflows or breaks mid-word; >=320 unchanged */
+  @media (max-width:319px){.wrap h1{font-size:28px!important;}.card h2{font-size:19px!important;}h4{font-size:17px!important;}.brand span{font-size:18px!important;}.brand img{width:32px!important;height:32px!important;}.nav-cta{padding:10px 12px!important;font-size:13px!important;gap:4px!important;}}
 </style>
 </head>
 <body>
