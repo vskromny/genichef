@@ -50,7 +50,10 @@
 /* 860 not 760: on tablets the DE section links wrap and touch the logo (row 1472) */
 @media (max-width:860px){.navlink{display:none!important;}}
 @media (max-width:640px){.nav-cta{white-space:nowrap;display:none!important;}}
-  h3,h4{hyphens:auto;overflow-wrap:anywhere;}
+  /* 2013: manual, not auto: auto split words that fit (Wo-che, konfigu-rieren, Des-serts); words that can be too wide carry &shy; */
+  h3,h4{-webkit-hyphens:manual;hyphens:manual;overflow-wrap:anywhere;}
+  /* 2013: 2-col meal-type cards: 24px side padding left ~80px for the word at 320px */
+  @media (max-width:400px){div:has(> h4){padding:20px 8px!important;}}
   /* desktop: &shy; is for narrow screens only; !important beats inline hyphens:manual. .shy-ok = word wider than its card even at 1440; 1024 not 641: feature cards are too narrow on tablets */
   @media (min-width:1024px){h1,h2,h3:not(.shy-ok),h4{-webkit-hyphens:none!important;hyphens:none!important;}}
   @media (min-width:1024px){.nw-lg{white-space:nowrap}}
@@ -189,7 +192,7 @@
         </div>
         <div style="background:#fff;border-radius:22px;padding:26px;box-shadow:0 16px 36px -22px rgba(80,50,10,.4);border:1.5px solid #F4E6CE;">
           <div style="width:58px;height:58px;border-radius:16px;background:#FFE7D2;display:flex;align-items:center;justify-content:center;font-size:27px;margin-bottom:14px;">&#128218;</div>
-          <h3 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:22px;">Rezeptbibliothek</h3>
+          <h3 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:22px;">Rezept&shy;bibliothek</h3>
           <p style="color:#6B5847;font-weight:500;margin-top:6px;line-height:1.5;">Deine Lieblingsrezepte, alle an einem Ort.</p>
         </div>
       </div>
@@ -203,19 +206,19 @@
           <button data-tab="fitness" style="cursor:pointer;border:none;font-family:'Nunito',sans-serif;padding:12px 24px;border-radius:999px;font-weight:800;font-size:15px;background:#fff;color:#3B5A00;box-shadow:0 6px 16px -10px rgba(80,50,10,.4);transition:all .25s ease;">Fitnessziele</button>
         </div>
         <div data-panel="meal" style="display:grid;grid-template-columns:repeat(4,1fr);gap:18px;">
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127859;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Frühstück</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127859;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Früh&shy;stück</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129386;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Mittag&shy;essen</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127837;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Abend&shy;essen</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129473;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Desserts</h4></div>
         </div>
         <div data-panel="diet" style="display:none;grid-template-columns:repeat(4,1fr);gap:18px;">
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129382;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vegetarisch</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129382;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vege&shy;tarisch</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127793;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Vegan</h4></div>
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129371;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Milchfrei</h4></div>
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127806;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Glutenfrei</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129371;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Milch&shy;frei</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127806;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Gluten&shy;frei</h4></div>
         </div>
         <div data-panel="fitness" style="display:none;grid-template-columns:repeat(4,1fr);gap:18px;">
-          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#128170;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Proteinreich</h4></div>
+          <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#128170;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Protein&shy;reich</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#127939;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Low Carb</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#129388;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Kalorienarm</h4></div>
           <div style="background:#fff;border:1.5px solid #F4E6CE;border-radius:18px;padding:24px;box-shadow:0 12px 30px -22px rgba(80,50,10,.4);"><div style="font-size:38px;">&#10084;&#65039;</div><h4 style="font-family:'Shantell Sans',cursive;font-weight:700;font-size:20px;margin-top:10px;">Herzgesund</h4></div>
