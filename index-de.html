@@ -59,6 +59,8 @@
   @media (min-width:1024px){h1,h2,h3:not(.shy-ok),h4{-webkit-hyphens:none!important;hyphens:none!important;}}
   @media (min-width:1024px){.nw-lg{white-space:nowrap}}
   @media (max-width:360px){.nav-cta{padding:11px 14px;min-height:44px;font-size:14px;gap:6px;}.brand{gap:8px;}.brand img{width:36px;height:36px;}}
+  /* 2043: at <=360px the left dish circle sat on the Recipe found toast */
+  @media (max-width:360px){.hero-dish-l{bottom:84px!important;}}
   /* 2016: below 320px (Fold cover screens): smaller h1/h2 and nav so nothing overflows or breaks mid-word; >=320 unchanged */
   @media (max-width:319px){.wrap h1{font-size:28px!important;}.card h2{font-size:19px!important;}h4{font-size:17px!important;}.brand span{font-size:18px!important;}.brand img{width:32px!important;height:32px!important;}.nav-cta{padding:10px 12px!important;font-size:13px!important;gap:4px!important;}[data-hero] h1{font-size:32px!important;}}
 </style>
@@ -114,7 +116,7 @@
 
     <div style="position:relative;display:flex;justify-content:center;align-items:center;min-height:580px;">
       <span data-par="0.05" style="position:absolute;top:24px;right:0;z-index:4;"><span style="display:block;width:104px;height:104px;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 16px 30px -12px rgba(80,50,10,.5);animation:bobR 6s ease-in-out infinite;"><img alt="" width="320" height="320" src="resources/hero-dish-pasta.jpg" style="width:100%;height:100%;object-fit:cover;"></span></span>
-      <span data-par="0.09" style="position:absolute;bottom:54px;left:-8px;z-index:4;"><span style="display:block;width:112px;height:112px;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 16px 30px -12px rgba(80,50,10,.5);animation:bobS 7s ease-in-out infinite;"><img alt="" width="336" height="336" src="resources/hero-dish-veg.jpg" style="width:100%;height:100%;object-fit:cover;"></span></span>
+      <span class="hero-dish-l" data-par="0.09" style="position:absolute;bottom:54px;left:-8px;z-index:4;"><span style="display:block;width:112px;height:112px;border-radius:50%;overflow:hidden;border:5px solid #fff;box-shadow:0 16px 30px -12px rgba(80,50,10,.5);animation:bobS 7s ease-in-out infinite;"><img alt="" width="336" height="336" src="resources/hero-dish-veg.jpg" style="width:100%;height:100%;object-fit:cover;"></span></span>
       <span data-par="0.04" class="hero-doodle" style="position:absolute;top:-6px;left:0;font-family:'Caveat',cursive;font-weight:700;font-size:30px;color:#3B5A00;transform:rotate(-8deg);">knips es! &#8600;</span>
 
       <div data-tilt style="position:relative;z-index:3;transition:transform .25s ease;transform-style:preserve-3d;">
